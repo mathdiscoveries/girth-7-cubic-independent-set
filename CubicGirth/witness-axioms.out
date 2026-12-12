@@ -1,0 +1,8 @@
+'CubicGirthWitness.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirthWitness.girthEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirthSanity.girthEightNonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirthSanity.girthSevenNonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirthSanity.edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirthSanity.edgelessCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirthSanity.rejectsCountingAdjacentPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGirth.independentSetCount_tutteCoxeter' depends on axioms: [propext, Classical.choice, Quot.sound]

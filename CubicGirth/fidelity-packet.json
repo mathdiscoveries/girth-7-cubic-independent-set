@@ -1,0 +1,71 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "CubicGirth.independentSetCount",
+      "type": "{n : ℕ} → (G : SimpleGraph (Fin n)) → [DecidableRel G.Adj] → ℕ",
+      "value": "fun {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] => {s ∈ Finset.univ.powerset | G.IsIndepSet ↑s}.card",
+      "value_typed": "fun {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] =>\n  {s ∈ Finset.univ.powerset | G.IsIndepSet (↑s : Set (Fin n))}.card"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "CubicGirth.girthEightBound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CubicGirth.girthEightBound",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CubicGirth.girthSevenBound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CubicGirth.girthSevenBound",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CubicGirth.girthEightBound",
+      "statement": "∀ (n : ℕ), 0 < n → ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj], G.IsRegularOfDegree 3 → 8 ≤ G.egirth → Real.log ↑(CubicGirth.independentSetCount G) / ↑n ≤ Real.log 476187 / 30 + 8404413609419833539e-24",
+      "statement_sha256": "44cea9b5922d63029c3b6d65a99a694302578d545056acf1bcfe04ec9fd4a9ed",
+      "statement_typed": "∀ (n : ℕ), 0 < n → ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj], G.IsRegularOfDegree 3 → 8 ≤ G.egirth → Real.log (↑(CubicGirth.independentSetCount G) : ℝ) / (↑n : ℝ) ≤ Real.log 476187 / 30 + 8404413609419833539e-24"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CubicGirth.girthSevenBound",
+      "statement": "∀ (n : ℕ), 0 < n → ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj], G.IsRegularOfDegree 3 → 7 ≤ G.egirth → Real.log ↑(CubicGirth.independentSetCount G) / ↑n ≤ Real.log 476187 / 30 + 8586237239455637230e-24",
+      "statement_sha256": "cc08fa58cbed88784d3ecc89b09dccfb97f2912342e52337cf5017aed6e5f5e5",
+      "statement_typed": "∀ (n : ℕ), 0 < n → ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj], G.IsRegularOfDegree 3 → 7 ≤ G.egirth → Real.log (↑(CubicGirth.independentSetCount G) : ℝ) / (↑n : ℝ) ≤ Real.log 476187 / 30 + 8586237239455637230e-24"
+    },
+    {
+      "name": "CubicGirth.tutteCoxeter_exists",
+      "statement": "∃ (G : SimpleGraph (Fin 30)) (x : DecidableRel G.Adj), G.IsRegularOfDegree 3 ∧ 8 ≤ G.egirth ∧ CubicGirth.independentSetCount G = 476187",
+      "statement_sha256": "2d6138f8d3b6f6b1fc1709e990120558984f780368f0b69b12bcecf5f4b26831"
+    }
+  ]
+}

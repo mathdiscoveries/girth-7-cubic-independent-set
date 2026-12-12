@@ -1,0 +1,185 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "18d92a3ff80ff2611c7abf1b041b2d006a4572ad2dc006d19bafd4c1f1204284",
+      "source_lines": 51,
+      "reader_sha256": "47a1f1f0ee546b86cf84fe234ce1dec97554df0d4877c7b7b8587c5a33247f3f",
+      "reader_lines": 71,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "29c7c073486bf7c82c2e8a429856d6ad75526105015113cc69835c8b63ad64ef",
+      "source_lines": 11,
+      "reader_sha256": "5b2489c0fcb61fb897649a426150943de5586fdc960a5922421d214eb74a760e",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CubicGirth/Girth7.lean",
+      "source_sha256": "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
+      "source_lines": 598,
+      "reader_sha256": "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
+      "reader_lines": 598,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "fdce891b6b9e57dccb2134eede99379da1c9e10164b7ceefd516bfc8e9cb4576",
+      "dossier_code_sha256": "8a2f01908769f2873d2e4a4c9afedc10243b7034bf434185da36d812b72a6bba",
+      "dossier_doc_slots": [
+        [
+          136,
+          false,
+          "mod_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          393,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth8.lean",
+      "source_sha256": "ebbbd78e0d9a3bb78bdb2abcc1ebedb585c9f1e761512876949379c8ca0e94c4",
+      "source_lines": 1038,
+      "reader_sha256": "ebbbd78e0d9a3bb78bdb2abcc1ebedb585c9f1e761512876949379c8ca0e94c4",
+      "reader_lines": 1038,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b3e19abd203ec47b574b7a8b5393dd6f4f4f331d019771778d8563d012142ab2",
+      "dossier_code_sha256": "d55fb19855cd269db0f5c74f51c0fa5ceb439fdf73ce9e7385608a56899da552",
+      "dossier_doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          459,
+          false,
+          "decl_doc"
+        ],
+        [
+          492,
+          false,
+          "decl_doc"
+        ],
+        [
+          525,
+          false,
+          "decl_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ],
+        [
+          793,
+          false,
+          "mod_doc"
+        ],
+        [
+          793,
+          false,
+          "decl_doc"
+        ],
+        [
+          909,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/fidelity.json",
+      "source_sha256": "0f0bdf43694a86dc67a1950ef5ed2e8388296b829b777fe075a2809dd4c4ff16",
+      "source_lines": 75,
+      "reader_sha256": "6835747c58589ca256a3a8f2c96f47113a99075ab2e9d09910b5fcae075ddc94",
+      "reader_lines": 61,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "CubicGirth/receipt.json",
+      "source_sha256": "f82f61a75a46a7a27d24bf4e13d97baaf1218a227d79c6200e91156c817b4c71",
+      "source_lines": 4338,
+      "reader_sha256": "7d21e8281136d18fe61d89f4bcaf821e822da3d53cdfb57e147715709d4d0e48",
+      "reader_lines": 4257,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "951ce9727364b479967eee08d7c8b2fa87068e411df3b8761c7c100d16a6026a",
+      "source_lines": 44,
+      "reader_sha256": "1a17c20c769d19df95feda77f27abc9fb63c3b359b25eb6283106e45d6edeb04",
+      "reader_lines": 46,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "Solution.lean",
+      "source_sha256": "a227f8e692af3262b9063870a8bfbc93034714e8d2d6f6d313e597e4203327fc",
+      "source_lines": 13,
+      "reader_sha256": "a227f8e692af3262b9063870a8bfbc93034714e8d2d6f6d313e597e4203327fc",
+      "reader_lines": 13,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4656860b8a44de4c25ef0f92d32d1ca5d718fe12816129e2be63c9cb286c29b2",
+      "dossier_code_sha256": "26cc24d5d4a5408275f660f5da31187a1749b594fd8c96553545bfd70501180f",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "8806fa01b32675c13df97bd63a6b66ba89536ba75a4b481a041cf5f13c0d6123",
+      "source_lines": 150,
+      "reader_sha256": "0625a19adad59fab00e369a506570e844e6aaf2d7ebe0b522828c0efc9d09979",
+      "reader_lines": 150,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Independent-Set Free-Energy Bounds for Cubic Graphs of Girth at Least 7 and 8"
+  description: >-
+    For any finite simple graph G on Fin n, let i(G) denote its number of
+    independent vertex subsets (including the empty set). This Lean 4 + Mathlib
+    formalization proves 3 of 3 compared main results unconditionally in pure
+    kernel with zero external hypotheses: for every finite 3-regular graph G on
+    n > 0 vertices with girth at least 7, (1/n) log i(G) <= (1/30) log 476187 +
+    0.000008586237239455637230; for girth at least 8, (1/n) log i(G) <= (1/30)
+    log 476187 + 0.000008404413609419833539; and there exists a 30-vertex
+    3-regular graph of girth at least 8 (the Tutte-Coxeter (3,8)-cage) with
+    exact independent-set count 476187. The proof combines oriented-edge mass
+    transport, a self-contained depth-2 bound on [0, 1/32], an Aut(T_3)-orbit
+    induction classifying all admissible girth-7 depth-3 leaf configurations
+    into 5195 canonical orbits, and 13 exact homogeneous integer Bernstein
+    interval certificates covering [1/32, 1]. AI systems generated and checked
+    this work. No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/girth-7-cubic-independent-set
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C69", "05C30", "05C35"]
+
+sources:
+  - title: "Independent-Set Free-Energy Bounds for Cubic Graphs of Girth at Least 7 and 8"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/girth-7-cubic-independent-set"
+    type: paper
+    location: "https://mathdiscoveries.org/results/girth-7-cubic-independent-set"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/girth-7-cubic-independent-set). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Counting independent sets in cubic graphs of given girth"
+    authors:
+      - "Guillem Perarnau"
+      - "Will Perkins"
+    id: "doi:10.1016/j.jctb.2018.04.009"
+    type: paper
+    location: "J. Combin. Theory Ser. B 133 (2018), 211-242; arXiv:1611.01474"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Introduces the local-occupancy linear-programming framework for high-girth cubic graphs, states Conjecture 1 for the Tutte-Coxeter (3,8)-cage, and proves Corollary 6."
+  - title: "Counterexamples to conjectures on the occupancy fraction of graphs"
+    authors:
+      - "Stijn Cambie"
+      - "Jorik Jooken"
+    id: "doi:10.1090/mcom/4121"
+    type: paper
+    location: "Math. Comp. 95(360) (2025), 2091-2102; arXiv:2311.05542"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Math. Comp. 95(360) (2025), 2091-2102 (arXiv:2311.05542). Refutes Conjectures 2-5 of Perarnau and Perkins while noting that Conjecture 1 appears to hold."
+  - title: "Independent sets, matchings, and occupancy fractions"
+    authors:
+      - "Ewan Davies"
+      - "Matthew Jenssen"
+      - "Will Perkins"
+      - "Barnaby Roberts"
+    id: "doi:10.1112/jlms.12056"
+    type: paper
+    location: "J. London Math. Soc. 96(1) (2017), 47-66; arXiv:1508.04675"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Introduces the occupancy-fraction linear-programming method for regular graphs."
+  - title: "An entropy approach to the hard-core model on bipartite graphs"
+    authors:
+      - "Jeff Kahn"
+    id: "doi:10.1017/S0963548301004631"
+    type: paper
+    location: "Combin. Probab. Comput. 10(3) (2001), 219-237"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Historical background: extremal independent-set bound for bipartite d-regular graphs via entropy."
+  - title: "The number of independent sets in a regular graph"
+    authors:
+      - "Yufei Zhao"
+    id: "doi:10.1017/S0963548309990538"
+    type: paper
+    location: "Combin. Probab. Comput. 19(2) (2010), 315-320; arXiv:0909.3354"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Historical background: proves the K_{d,d} independent-set bound for all d-regular graphs beyond the bipartite case."
+  - title: "A family of cubical graphs"
+    authors:
+      - "W. T. Tutte"
+    id: "doi:10.1017/S0305004100023720"
+    type: paper
+    location: "Math. Proc. Cambridge Philos. Soc. 43(4) (1947), 459-474"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Historical background: introduces the 30-vertex Tutte-Coxeter (3,8)-cage H_{3,8}."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 3 Palomar Comparator specification sorry placeholders). Proves all 3 of 3 compared main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, and the Tutte-Coxeter witness certification tutteCoxeter_exists)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, certificate optimization, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 3 of 3 compared main results declared in Challenge.lean (girthSevenBound, girthEightBound, and the Tutte-Coxeter witness certification tutteCoxeter_exists) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. Perarnau and Perkins's Conjecture 1 (exact zero-residual optimality of the Tutte-Coxeter graph) remains open and is not claimed."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via CubicGirth/Verify.lean and CubicGirth/Sanity.lean (zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 3 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment maps the formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and domain/quantifier signoffs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "CubicGirth"
+  statements:
+    - source: "Theorem 2 (Challenge.lean / girthSevenBound)"
+      lean: "CubicGirth.girthSevenBound"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional girth >= 7 cubic independent-set free-energy bound: (1/n) log i(G) <= (1/30) log 476187 + 0.000008586237239455637230."
+    - source: "Theorem 3 (Challenge.lean / girthEightBound)"
+      lean: "CubicGirth.girthEightBound"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional girth >= 8 cubic independent-set free-energy bound: (1/n) log i(G) <= (1/30) log 476187 + 0.000008404413609419833539."
+    - source: "Proposition 4 (Challenge.lean / tutteCoxeter_exists)"
+      lean: "CubicGirth.tutteCoxeter_exists"
+      module: "Challenge"
+      status: proved
+      note: "Pure-kernel Tutte-Coxeter witness certification: existence of a 30-vertex cubic graph of girth >= 8 with exact independent-set count 476187."

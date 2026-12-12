@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+type: software
+title: "Independent-Set Free-Energy Bounds for Cubic Graphs of Girth at Least 7 and 8"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/girth-7-cubic-independent-set"

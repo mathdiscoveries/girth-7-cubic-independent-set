@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CubicGirth.girthSevenBound",
+    "CubicGirth.girthEightBound",
+    "CubicGirth.tutteCoxeter_exists"
+  ]
+}

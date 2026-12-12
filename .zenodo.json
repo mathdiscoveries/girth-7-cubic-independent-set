@@ -1,0 +1,71 @@
+{
+  "upload_type": "software",
+  "title": "Independent-Set Free-Energy Bounds for Cubic Graphs of Girth at Least 7 and 8",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving unconditional upper bounds on (1/n) log i(G) for every finite 3-regular graph G of girth at least 7 (within 8.586237239455637230e-6 of the Tutte-Coxeter free energy (1/30) log 476187) and of girth at least 8 (within 8.404413609419833539e-6), together with the exact 30-vertex Tutte-Coxeter witness count i(H) = 476187. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "graph theory",
+    "independent sets",
+    "cubic graphs",
+    "high girth",
+    "Tutte-Coxeter graph",
+    "hard-core model",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/girth-7-cubic-independent-set",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jctb.2018.04.009",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1611.01474",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/mcom/4121",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2311.05542",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1112/jlms.12056",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S0963548301004631",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S0963548309990538",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S0305004100023720",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
