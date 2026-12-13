@@ -5,5 +5,11 @@
     "CubicGirth.girthSevenBound",
     "CubicGirth.girthEightBound",
     "CubicGirth.tutteCoxeter_exists"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
   ]
 }
