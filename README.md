@@ -19,7 +19,7 @@ lake env lean CubicGirth/Verify.lean
 
 ## Proof Architecture
 
-The formalization proves all 3 compared main theorems (`girthSevenBound`, `girthEightBound`, and the Tutte-Coxeter witness certification `tutteCoxeter_exists`) completely inside the Lean 4 kernel (`0 sorry` in `Solution.lean` and the audited library, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds the 3 Palomar Comparator specification `sorry` placeholders):
+The formalization proves all 4 compared main theorems (`girthSevenBound`, `girthEightBound`, the Tutte-Coxeter witness certification `tutteCoxeter_exists`, and `tutteCoxeter_count`, which states the count for the exposed graph `tutteCoxeterGraph` given by LCF notation `[-13, -9, 7, -7, 9, 13]^5`) completely inside the Lean 4 kernel (`0 sorry` in `Solution.lean` and the audited library, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds the 4 Palomar Comparator specification `sorry` placeholders):
 
 1. **Hard-core occupancy MVT telescoping (`HardCore.lean`, `LogBounds.lean`):** Reduces `(1/n) log i(G)` to piecewise polynomial upper bounds on the hard-core occupancy fraction over `[0, 1/32]` and 13 subintervals covering `[1/32, 1]`, with exact two-sided `atanh` rational log enclosures and no measure-theoretic integration.
 2. **Self-contained depth-2 head (`LocalBall.lean`, `MassTransport.lean`, `Bernstein.lean`, `Depth2Head.lean`):** Bounds `(1/n) log P_G(1/32)` directly for all cubic graphs of girth at least 6 via oriented-edge mass transport over the 10 depth-2 local views and an exact degree-12 homogeneous integer Bernstein check.

@@ -6,6 +6,19 @@
       "type": "{n : ℕ} → (G : SimpleGraph (Fin n)) → [DecidableRel G.Adj] → ℕ",
       "value": "fun {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] => {s ∈ Finset.univ.powerset | G.IsIndepSet ↑s}.card",
       "value_typed": "fun {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] =>\n  {s ∈ Finset.univ.powerset | G.IsIndepSet (↑s : Set (Fin n))}.card"
+    },
+    {
+      "equations": [
+        {
+          "name": "CubicGirth.tutteCoxeterGraph.eq_1",
+          "statement": "CubicGirth.tutteCoxeterGraph =\n  SimpleGraph.fromRel fun (v w : Fin 30) =>\n    w ∈\n      match (↑v : ℕ) with\n      | 0 => [1, 17, 29]\n      | 1 => [0, 2, 22]\n      | 2 => [1, 3, 9]\n      | 3 => [2, 4, 26]\n      | 4 => [3, 5, 13]\n      | 5 => [4, 6, 18]\n      | 6 => [5, 7, 23]\n      | 7 => [6, 8, 28]\n      | 8 => [7, 9, 15]\n      | 9 => [2, 8, 10]\n      | 10 => [9, 11, 19]\n      | 11 => [10, 12, 24]\n      | 12 => [11, 13, 29]\n      | 13 => [4, 12, 14]\n      | 14 => [13, 15, 21]\n      | 15 => [8, 14, 16]\n      | 16 => [15, 17, 25]\n      | 17 => [0, 16, 18]\n      | 18 => [5, 17, 19]\n      | 19 => [10, 18, 20]\n      | 20 => [19, 21, 27]\n      | 21 => [14, 20, 22]\n      | 22 => [1, 21, 23]\n      | 23 => [6, 22, 24]\n      | 24 => [11, 23, 25]\n      | 25 => [16, 24, 26]\n      | 26 => [3, 25, 27]\n      | 27 => [20, 26, 28]\n      | 28 => [7, 27, 29]\n      | 29 => [0, 12, 28]\n      | x => []"
+        }
+      ],
+      "kind": "def",
+      "name": "CubicGirth.tutteCoxeterGraph",
+      "type": "SimpleGraph (Fin 30)",
+      "value": "SimpleGraph.fromRel fun (v w : Fin 30) =>\n  w ∈\n    match ↑v with\n    | 0 => [1, 17, 29]\n    | 1 => [0, 2, 22]\n    | 2 => [1, 3, 9]\n    | 3 => [2, 4, 26]\n    | 4 => [3, 5, 13]\n    | 5 => [4, 6, 18]\n    | 6 => [5, 7, 23]\n    | 7 => [6, 8, 28]\n    | 8 => [7, 9, 15]\n    | 9 => [2, 8, 10]\n    | 10 => [9, 11, 19]\n    | 11 => [10, 12, 24]\n    | 12 => [11, 13, 29]\n    | 13 => [4, 12, 14]\n    | 14 => [13, 15, 21]\n    | 15 => [8, 14, 16]\n    | 16 => [15, 17, 25]\n    | 17 => [0, 16, 18]\n    | 18 => [5, 17, 19]\n    | 19 => [10, 18, 20]\n    | 20 => [19, 21, 27]\n    | 21 => [14, 20, 22]\n    | 22 => [1, 21, 23]\n    | 23 => [6, 22, 24]\n    | 24 => [11, 23, 25]\n    | 25 => [16, 24, 26]\n    | 26 => [3, 25, 27]\n    | 27 => [20, 26, 28]\n    | 28 => [7, 27, 29]\n    | 29 => [0, 12, 28]\n    | x => []",
+      "value_typed": "SimpleGraph.fromRel fun (v w : Fin 30) =>\n  w ∈\n    match (↑v : ℕ) with\n    | 0 => [1, 17, 29]\n    | 1 => [0, 2, 22]\n    | 2 => [1, 3, 9]\n    | 3 => [2, 4, 26]\n    | 4 => [3, 5, 13]\n    | 5 => [4, 6, 18]\n    | 6 => [5, 7, 23]\n    | 7 => [6, 8, 28]\n    | 8 => [7, 9, 15]\n    | 9 => [2, 8, 10]\n    | 10 => [9, 11, 19]\n    | 11 => [10, 12, 24]\n    | 12 => [11, 13, 29]\n    | 13 => [4, 12, 14]\n    | 14 => [13, 15, 21]\n    | 15 => [8, 14, 16]\n    | 16 => [15, 17, 25]\n    | 17 => [0, 16, 18]\n    | 18 => [5, 17, 19]\n    | 19 => [10, 18, 20]\n    | 20 => [19, 21, 27]\n    | 21 => [14, 20, 22]\n    | 22 => [1, 21, 23]\n    | 23 => [6, 22, 24]\n    | 24 => [11, 23, 25]\n    | 25 => [16, 24, 26]\n    | 26 => [3, 25, 27]\n    | 27 => [20, 26, 28]\n    | 28 => [7, 27, 29]\n    | 29 => [0, 12, 28]\n    | x => []"
     }
   ],
   "footguns": [
@@ -61,6 +74,11 @@
       "statement": "∀ (n : ℕ), 0 < n → ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj], G.IsRegularOfDegree 3 → 7 ≤ G.egirth → Real.log ↑(CubicGirth.independentSetCount G) / ↑n ≤ Real.log 476187 / 30 + 8586237239455637230e-24",
       "statement_sha256": "cc08fa58cbed88784d3ecc89b09dccfb97f2912342e52337cf5017aed6e5f5e5",
       "statement_typed": "∀ (n : ℕ), 0 < n → ∀ (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj], G.IsRegularOfDegree 3 → 7 ≤ G.egirth → Real.log (↑(CubicGirth.independentSetCount G) : ℝ) / (↑n : ℝ) ≤ Real.log 476187 / 30 + 8586237239455637230e-24"
+    },
+    {
+      "name": "CubicGirth.tutteCoxeter_count",
+      "statement": "CubicGirth.tutteCoxeterGraph.IsRegularOfDegree 3 ∧ 8 ≤ CubicGirth.tutteCoxeterGraph.egirth ∧ CubicGirth.independentSetCount CubicGirth.tutteCoxeterGraph = 476187",
+      "statement_sha256": "b88765a6cc399366cf19b51510a33f0dc078b971264cb2a5e8c8bdb5a3f7b2d8"
     },
     {
       "name": "CubicGirth.tutteCoxeter_exists",

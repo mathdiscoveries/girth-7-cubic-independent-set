@@ -4,7 +4,8 @@
   "theorem_names": [
     "CubicGirth.girthSevenBound",
     "CubicGirth.girthEightBound",
-    "CubicGirth.tutteCoxeter_exists"
+    "CubicGirth.tutteCoxeter_exists",
+    "CubicGirth.tutteCoxeter_count"
   ],
   "definition_names": [],
   "permitted_axioms": [

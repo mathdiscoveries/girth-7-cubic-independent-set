@@ -6,13 +6,14 @@ project:
   description: >-
     For any finite simple graph G on Fin n, let i(G) denote its number of
     independent vertex subsets (including the empty set). This Lean 4 + Mathlib
-    formalization proves 3 of 3 compared main results unconditionally in pure
+    formalization proves 4 of 4 compared main results unconditionally in pure
     kernel with zero external hypotheses: for every finite 3-regular graph G on
     n > 0 vertices with girth at least 7, (1/n) log i(G) <= (1/30) log 476187 +
     0.000008586237239455637230; for girth at least 8, (1/n) log i(G) <= (1/30)
-    log 476187 + 0.000008404413609419833539; and there exists a 30-vertex
-    3-regular graph of girth at least 8 (the Tutte-Coxeter (3,8)-cage) with
-    exact independent-set count 476187. The proof combines oriented-edge mass
+    log 476187 + 0.000008404413609419833539; and the explicit Tutte-Coxeter
+    (3,8)-cage, LCF notation [-13, -9, 7, -7, 9, 13]^5 on 30 vertices, is
+    3-regular of girth at least 8 with exact independent-set count 476187, so
+    such a graph exists. The proof combines oriented-edge mass
     transport, a self-contained depth-2 bound on [0, 1/32], an Aut(T_3)-orbit
     induction classifying all admissible girth-7 depth-3 leaf configurations
     into 5195 canonical orbits, and 13 exact homogeneous integer Bernstein
@@ -102,7 +103,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 3 Palomar Comparator specification sorry placeholders). Proves all 3 of 3 compared main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, and the Tutte-Coxeter witness certification tutteCoxeter_exists)."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -122,13 +123,13 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 3 of 3 compared main results declared in Challenge.lean (girthSevenBound, girthEightBound, and the Tutte-Coxeter witness certification tutteCoxeter_exists) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. Perarnau and Perkins's Conjecture 1 (exact zero-residual optimality of the Tutte-Coxeter graph) remains open and is not claimed."
+  divergences: "All 4 of 4 compared main results declared in Challenge.lean (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. Perarnau and Perkins's Conjecture 1 (exact zero-residual optimality of the Tutte-Coxeter graph) remains open and is not claimed."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via CubicGirth/Verify.lean and CubicGirth/Sanity.lean (zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 3 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment maps the formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and domain/quantifier signoffs. No human mathematician has yet refereed the proof."
+  notes: "Checked via CubicGirth/Verify.lean and CubicGirth/Sanity.lean (zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment maps the formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and domain/quantifier signoffs. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "CubicGirth"
@@ -147,4 +148,9 @@ alignment:
       lean: "CubicGirth.tutteCoxeter_exists"
       module: "Challenge"
       status: proved
-      note: "Pure-kernel Tutte-Coxeter witness certification: existence of a 30-vertex cubic graph of girth >= 8 with exact independent-set count 476187."
+      note: "Pure-kernel Tutte-Coxeter witness certification, existence-only: this compared statement asserts only the existence of a 30-vertex cubic graph of girth >= 8 with exact independent-set count 476187; the named graph is pinned in CubicGirth.tutteCoxeter_count."
+    - source: "Proposition 4 (Challenge.lean / tutteCoxeter_count)"
+      lean: "CubicGirth.tutteCoxeter_count"
+      module: "Challenge"
+      status: proved
+      note: "Pure-kernel count for the named graph: the exposed definition tutteCoxeterGraph (LCF [-13, -9, 7, -7, 9, 13]^5 on Fin 30) is 3-regular, has girth >= 8, and has exactly 476187 independent sets."

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "CubicGirth",
-  "sources_sha256": "f40c0fc9c1fa8745b1bb86f7821e0b96b87048e340625b0daa22b65ebb7c030a",
+  "sources_sha256": "ce7242db31455937a96c45c84b95db27b64611e8f651b345ee5cfa6e68c766b6",
   "claims": [
     {
       "claim_id": "girth-seven-bound",
@@ -33,6 +33,17 @@
       "informal_statement": "There exists a finite simple 3-regular graph H on 30 vertices of girth at least 8 with exact independent-set count i(H) = 476187.",
       "witness_coverage": "inapplicable",
       "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "tutte-coxeter-count",
+      "is_main": false,
+      "lean_theorem": "CubicGirth.tutteCoxeter_count",
+      "lean_statement_sha256": "b88765a6cc399366cf19b51510a33f0dc078b971264cb2a5e8c8bdb5a3f7b2d8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "Define H_{3,8} on Fin 30 by the 30-cycle plus LCF chords [-13, -9, 7, -7, 9, 13]^5. Then H_{3,8} is 3-regular, has girth at least 8, and has exact independent-set count i(H_{3,8}) = 476187.",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
     }
   ],
   "footgun_signoffs": [
@@ -56,6 +67,5 @@
       "declaration": "CubicGirth.girthSevenBound",
       "justification": "Real.log is applied to the cast of independentSetCount G, which is >= 1 because the empty set always counts. It is also applied to the literal 476187 > 0. Both are inside the domain where Real.log agrees with the mathematical natural log. No junk value can be reached under the hypotheses."
     }
-  ],
-  "shipped_source_files": 172
+  ]
 }

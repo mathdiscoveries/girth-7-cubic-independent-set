@@ -357,6 +357,8 @@ set_option autoImplicit false
 #print axioms CubicGirth.sum_piFinset_prod
 #print axioms CubicGirth.sum_vertexWeight_eq_mul_deriv
 #print axioms CubicGirth.sum_weighted_edgeDiff_eq_zero
+#print axioms CubicGirth.tutteCoxeterGraph_eq_witness
+#print axioms CubicGirth.tutteCoxeter_count
 #print axioms CubicGirth.tutteCoxeter_exists
 #print axioms CubicGirth.union_mem_indepSets_iff
 #print axioms CubicGirth.weak_duality_from_local_ball

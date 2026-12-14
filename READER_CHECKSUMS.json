@@ -11,14 +11,6 @@
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "CITATION.cff",
-      "source_sha256": "29c7c073486bf7c82c2e8a429856d6ad75526105015113cc69835c8b63ad64ef",
-      "source_lines": 11,
-      "reader_sha256": "5b2489c0fcb61fb897649a426150943de5586fdc960a5922421d214eb74a760e",
-      "reader_lines": 10,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "CubicGirth/Girth7.lean",
       "source_sha256": "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
       "source_lines": 598,
@@ -134,36 +126,36 @@
     },
     {
       "path": "CubicGirth/fidelity.json",
-      "source_sha256": "0f0bdf43694a86dc67a1950ef5ed2e8388296b829b777fe075a2809dd4c4ff16",
-      "source_lines": 75,
-      "reader_sha256": "6835747c58589ca256a3a8f2c96f47113a99075ab2e9d09910b5fcae075ddc94",
-      "reader_lines": 61,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "b2a1486a5e3eb5c0f02f699fc09d3a1c758b14519329dadfbf9a390211c228dd",
+      "source_lines": 86,
+      "reader_sha256": "ea3cee1aaf7a728a9be438ba6a3895552233c8aac967d1d651f5557b4a55773d",
+      "reader_lines": 71,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "CubicGirth/receipt.json",
-      "source_sha256": "f82f61a75a46a7a27d24bf4e13d97baaf1218a227d79c6200e91156c817b4c71",
-      "source_lines": 4338,
-      "reader_sha256": "7d21e8281136d18fe61d89f4bcaf821e822da3d53cdfb57e147715709d4d0e48",
-      "reader_lines": 4257,
+      "source_sha256": "5ef7a2ea6a5ca34393d3801ef81f517557c21de83c2375123d4d12279195e9dd",
+      "source_lines": 4416,
+      "reader_sha256": "16184e868cafd433c3326daaa17259fb987cb1fa8b72a0cd62bf0419cb4d1fa9",
+      "reader_lines": 4335,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "951ce9727364b479967eee08d7c8b2fa87068e411df3b8761c7c100d16a6026a",
+      "source_sha256": "e8d6c1f70bc141b979f334cd5b1198b676ab32cf11bfdef318fdf6ce3d9cb5fb",
       "source_lines": 44,
-      "reader_sha256": "1a17c20c769d19df95feda77f27abc9fb63c3b359b25eb6283106e45d6edeb04",
+      "reader_sha256": "af07ad7ab81d1fee2c863f3bd8b4e369a3f09903d1670e76cf700a7266601cbe",
       "reader_lines": 46,
       "summary": "reader checksum note added"
     },
     {
       "path": "Solution.lean",
-      "source_sha256": "a227f8e692af3262b9063870a8bfbc93034714e8d2d6f6d313e597e4203327fc",
+      "source_sha256": "c3cd9220e8bf260462fffe6f5df77ead11c48c44962f369e1492fbe7947b1e26",
       "source_lines": 13,
-      "reader_sha256": "a227f8e692af3262b9063870a8bfbc93034714e8d2d6f6d313e597e4203327fc",
+      "reader_sha256": "c3cd9220e8bf260462fffe6f5df77ead11c48c44962f369e1492fbe7947b1e26",
       "reader_lines": 13,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "4656860b8a44de4c25ef0f92d32d1ca5d718fe12816129e2be63c9cb286c29b2",
+      "dossier_sha256": "a227f8e692af3262b9063870a8bfbc93034714e8d2d6f6d313e597e4203327fc",
       "dossier_code_sha256": "26cc24d5d4a5408275f660f5da31187a1749b594fd8c96553545bfd70501180f",
       "dossier_doc_slots": [
         [
@@ -171,14 +163,18 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "a227f8e692af3262b9063870a8bfbc93034714e8d2d6f6d313e597e4203327fc",
+        "4656860b8a44de4c25ef0f92d32d1ca5d718fe12816129e2be63c9cb286c29b2"
       ]
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "8806fa01b32675c13df97bd63a6b66ba89536ba75a4b481a041cf5f13c0d6123",
-      "source_lines": 150,
-      "reader_sha256": "0625a19adad59fab00e369a506570e844e6aaf2d7ebe0b522828c0efc9d09979",
-      "reader_lines": 150,
+      "source_sha256": "3df9aa7a7ddb5a397c508a577ed75795175b83603a6185738eaab2a928027298",
+      "source_lines": 156,
+      "reader_sha256": "12531b605e5a852e3d253ff8b04be16b419c6f1ac539b6fbdefff700b35195e1",
+      "reader_lines": 156,
       "summary": "standalone reader metadata export"
     }
   ]

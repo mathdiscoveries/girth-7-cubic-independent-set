@@ -22,6 +22,13 @@ theorem tutteCoxeterCount :
     CubicGirth.independentSetCount CubicGirthWitness.graph = 476187 :=
   CubicGirth.independentSetCount_tutteCoxeter
 
+theorem tutteCoxeterGraphChord : CubicGirth.tutteCoxeterGraph.Adj 0 17 := by
+  decide
+
+theorem tutteCoxeterGraphRejectsSecondNeighbour :
+    ¬ CubicGirth.tutteCoxeterGraph.Adj 0 2 := by
+  decide
+
 theorem girthEightNonvacuous :
     ∃ (n : ℕ) (_ : 0 < n) (G : SimpleGraph (Fin n)) (_ : DecidableRel G.Adj)
       (_ : G.IsRegularOfDegree 3) (_ : 8 ≤ G.egirth), True :=
