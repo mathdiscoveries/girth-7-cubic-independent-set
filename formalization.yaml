@@ -34,9 +34,9 @@ sources:
   - title: "Independent-Set Free-Energy Bounds for Cubic Graphs of Girth at Least 7 and 8"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/girth-7-cubic-independent-set"
+    id: "https://doi.org/10.5281/zenodo.25185470"
     type: paper
-    location: "https://mathdiscoveries.org/results/girth-7-cubic-independent-set"
+    location: "https://doi.org/10.5281/zenodo.25185470"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion catalog record (https://mathdiscoveries.org/results/girth-7-cubic-independent-set). Generated and checked by AI systems. No human mathematician has yet refereed the proof."

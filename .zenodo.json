@@ -23,6 +23,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25185470",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/girth-7-cubic-independent-set",
       "relation": "isSupplementTo",
       "resource_type": "other"
