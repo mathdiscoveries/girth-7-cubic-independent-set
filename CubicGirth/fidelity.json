@@ -1,71 +1,88 @@
 {
   "schema_version": 2,
+  "discipline": "pure-math",
   "target": "CubicGirth",
-  "sources_sha256": "ce7242db31455937a96c45c84b95db27b64611e8f651b345ee5cfa6e68c766b6",
+  "spec_module": "Challenge",
+  "sources_sha256": "04ccf1d1a41279fea716759e43a40c1851f7df0149e7a61ff83f45df5b2de8fa",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": "Upper bounds on the per-vertex log independent-set count F(G) = (1/n) log i(G) for all finite cubic graphs of girth at least 7 and at least 8, each within an explicit additive slack of (1/30) log 476187; plus the Tutte-Coxeter witness: existence of a 30-vertex cubic graph of girth at least 8 with i = 476187, and the same three facts for the explicitly defined LCF graph H_{3,8} on Fin 30.",
   "claims": [
     {
-      "claim_id": "girth-seven-bound",
+      "claim_id": "thm2-girth7-bound",
+      "id": "thm2-girth7-bound",
+      "informal_statement": "Let G be a cubic graph of girth at least 7 on n vertices\n(any n). Then\n\n    (1/n) log i(G) <= (1/30) log 476187 + delta,   delta <= 8.5863e-6,\n\n(exactly: delta <= 0.000008586237239455637230, so F(G) <=\n0.435794116677514511035640 and i(G)^(1/n) <= 1.54619042715487503911).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "is_main": true,
       "lean_theorem": "CubicGirth.girthSevenBound",
       "lean_statement_sha256": "cc08fa58cbed88784d3ecc89b09dccfb97f2912342e52337cf5017aed6e5f5e5",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "informal_statement": "Let G be a cubic graph of girth at least 7 on n vertices (any n). Then (1/n) log i(G) <= (1/30) log 476187 + delta, delta <= 8.5863e-6, (exactly: delta <= 0.000008586237239455637230, so F(G) <= 0.435794116677514511035640 and i(G)^(1/n) <= 1.54619042715487503911).",
+      "witness_coverage": "required",
       "nonvacuous_witness": "CubicGirthSanity.girthSevenNonvacuous"
     },
     {
-      "claim_id": "girth-eight-bound",
+      "claim_id": "thm3-girth8-bound",
+      "id": "thm3-girth8-bound",
+      "informal_statement": "Every cubic graph G of girth at least 8 has\nF(G) <= F(H) + 8.4045e-6 (exactly: delta <= 0.000008404413609419833539,\ni(G)^(1/n) <= 1.54619014602094440560).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "is_main": true,
       "lean_theorem": "CubicGirth.girthEightBound",
       "lean_statement_sha256": "44cea9b5922d63029c3b6d65a99a694302578d545056acf1bcfe04ec9fd4a9ed",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "informal_statement": "Every cubic graph G of girth at least 8 has F(G) <= F(H) + 8.4045e-6 (exactly: delta <= 0.000008404413609419833539, i(G)^(1/n) <= 1.54619014602094440560).",
+      "witness_coverage": "required",
       "nonvacuous_witness": "CubicGirthSanity.girthEightNonvacuous"
     },
     {
-      "claim_id": "tutte-coxeter-exists",
+      "claim_id": "prop4-tutte-coxeter-exists",
+      "id": "prop4-tutte-coxeter-exists",
+      "informal_statement": "There exists a finite simple 3-regular graph H on 30 vertices of girth at\nleast 8 with exact independent-set count i(H) = 476187.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "is_main": true,
       "lean_theorem": "CubicGirth.tutteCoxeter_exists",
       "lean_statement_sha256": "2d6138f8d3b6f6b1fc1709e990120558984f780368f0b69b12bcecf5f4b26831",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "informal_statement": "There exists a finite simple 3-regular graph H on 30 vertices of girth at least 8 with exact independent-set count i(H) = 476187.",
       "witness_coverage": "inapplicable",
       "nonvacuous_witness": null
     },
     {
-      "claim_id": "tutte-coxeter-count",
-      "is_main": false,
-      "lean_theorem": "CubicGirth.tutteCoxeter_count",
-      "lean_statement_sha256": "b88765a6cc399366cf19b51510a33f0dc078b971264cb2a5e8c8bdb5a3f7b2d8",
+      "claim_id": "prop4-tutte-coxeter-count",
+      "id": "prop4-tutte-coxeter-count",
+      "informal_statement": "Define H_{3,8} on Fin 30 by the 30-cycle plus LCF chords\n[-13, -9, 7, -7, 9, 13]^5. Then H_{3,8} is 3-regular, has girth at least 8,\nand has exact independent-set count i(H_{3,8}) = 476187.",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "informal_statement": "Define H_{3,8} on Fin 30 by the 30-cycle plus LCF chords [-13, -9, 7, -7, 9, 13]^5. Then H_{3,8} is 3-regular, has girth at least 8, and has exact independent-set count i(H_{3,8}) = 476187.",
+      "is_main": true,
+      "lean_theorem": "CubicGirth.tutteCoxeter_count",
+      "lean_statement_sha256": "b88765a6cc399366cf19b51510a33f0dc078b971264cb2a5e8c8bdb5a3f7b2d8",
       "witness_coverage": "inapplicable",
       "nonvacuous_witness": null
     }
   ],
+  "external_hypotheses": [],
+  "open_problems": [],
   "footgun_signoffs": [
     {
-      "kind": "division_operator",
       "declaration": "CubicGirth.girthEightBound",
-      "justification": "There are two real divisions. In Real.log (count : R) / (n : R), the denominator is nonzero because of the hypothesis hn : 0 < n, and Nat.cast is injective, so Lean's x/0 = 0 rule never applies. Real.log 476187 / 30 divides by the nonzero literal 30. Function application binds tighter than /, so these parse as (log i(G))/n and (log 476187)/30. These are the source's (1/n) log i(G) and (1/30) log 476187, not log(i(G)/n) or log(476187/30). The constant 8404413609419833539e-24 is an OfScientific literal, which Mathlib reads as an exact rational in R. It is not a division and not a float."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "CubicGirth.girthEightBound",
-      "justification": "Real.log returns junk values only on inputs <= 0 (log 0 = 0, log x = log|x|). Its first argument is the cast of independentSetCount G, which is always >= 1 because the empty set is independent, so this is the genuine natural log and it is >= 0. Its second argument is the positive literal 476187. No input reaches a junk value, and the inequality has the same meaning as the source's F(G) <= F(H) + delta."
-    },
-    {
       "kind": "division_operator",
-      "declaration": "CubicGirth.girthSevenBound",
-      "justification": "Same structure as girthEightBound. The division by (n : R) is guarded by hn : 0 < n. The division by 30 uses a nonzero literal. Both parse as (log i(G))/n and (log 476187)/30, matching (1/n) log i(G) and (1/30) log 476187 in the source. The constant 8586237239455637230e-24 is the exact rational OfScientific literal, and it equals the source's 0.000008586237239455637230: there are 24 digits after the decimal point, and the significand is 8586237239455637230."
+      "status": "safe",
+      "justification": "The only division by a variable is Real.log (i(G) : ℝ) / (n : ℝ). The statement carries the explicit hypothesis 0 < n, so (n : ℝ) ≥ 1 > 0 and HDiv.hDiv at ℝ is ordinary field division; the totalized value x / 0 = 0 is unreachable. Even without the guard, n = 0 would only give 0 ≤ (log 476187)/30 + δ, a true and content-free case, so nothing is hidden. The other division, Real.log 476187 / 30, has a nonzero literal denominator. Precedence is (Real.log x) / n, so the left side is exactly the per-vertex free energy F(G) = (1/n) log i(G) of the English claim. (Applies identically to the girth-8 statement CubicGirth.girthEightBound.)"
     },
     {
+      "declaration": "CubicGirth.girthEightBound",
       "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Real.log is applied to (i(G) : ℝ) and to the literal 476187. independentSetCount G counts all Finsets s of Fin n with s pairwise non-adjacent; the empty set and every singleton qualify (pairwise is vacuous and SimpleGraph is loopless), so i(G) ≥ n + 1 ≥ 2 under 0 < n. Hence the argument is a real ≥ 2 and the junk conventions log 0 = 0 and log x = log |x| for x < 0 are never reached; Real.log is the genuine natural logarithm on both arguments, matching the English log (natural log, as the occupancy-integral identity F(G) = ∫_0^1 α_G(t)/t dt in the notation section requires). (Applies identically to the girth-8 statement CubicGirth.girthEightBound.)"
+    },
+    {
       "declaration": "CubicGirth.girthSevenBound",
-      "justification": "Real.log is applied to the cast of independentSetCount G, which is >= 1 because the empty set always counts. It is also applied to the literal 476187 > 0. Both are inside the domain where Real.log agrees with the mathematical natural log. No junk value can be reached under the hypotheses."
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The only division by a variable is Real.log (i(G) : ℝ) / (n : ℝ). The statement carries the explicit hypothesis 0 < n, so (n : ℝ) ≥ 1 > 0 and HDiv.hDiv at ℝ is ordinary field division; the totalized value x / 0 = 0 is unreachable. Even without the guard, n = 0 would only give 0 ≤ (log 476187)/30 + δ, a true and content-free case, so nothing is hidden. The other division, Real.log 476187 / 30, has a nonzero literal denominator. Precedence is (Real.log x) / n, so the left side is exactly the per-vertex free energy F(G) = (1/n) log i(G) of the English claim. (Applies identically to the girth-7 statement CubicGirth.girthSevenBound.)"
+    },
+    {
+      "declaration": "CubicGirth.girthSevenBound",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Real.log is applied to (i(G) : ℝ) and to the literal 476187. independentSetCount G counts all Finsets s of Fin n with s pairwise non-adjacent; the empty set and every singleton qualify (pairwise is vacuous and SimpleGraph is loopless), so i(G) ≥ n + 1 ≥ 2 under 0 < n. Hence the argument is a real ≥ 2 and the junk conventions log 0 = 0 and log x = log |x| for x < 0 are never reached; Real.log is the genuine natural logarithm on both arguments, matching the English log (natural log, as the occupancy-integral identity F(G) = ∫_0^1 α_G(t)/t dt in the notation section requires). (Applies identically to the girth-7 statement CubicGirth.girthSevenBound.)"
     }
   ]
 }

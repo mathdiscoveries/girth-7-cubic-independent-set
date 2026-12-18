@@ -472,60 +472,60 @@ def g7IndData06_16 : List (List ℕ) := [
 def g7IndData06 : List (List ℕ) := g7IndData06_0 ++ g7IndData06_1 ++ g7IndData06_2 ++ g7IndData06_3 ++ g7IndData06_4 ++ g7IndData06_5 ++ g7IndData06_6 ++ g7IndData06_7 ++ g7IndData06_8 ++ g7IndData06_9 ++ g7IndData06_10 ++ g7IndData06_11 ++ g7IndData06_12 ++ g7IndData06_13 ++ g7IndData06_14 ++ g7IndData06_15 ++ g7IndData06_16
 
 theorem g7IndData06_len : g7IndData06.length = 409 := by
-  have hl0 : g7IndData06_0.length = 25 := by decide
-  have hl1 : g7IndData06_1.length = 25 := by decide
-  have hl2 : g7IndData06_2.length = 25 := by decide
-  have hl3 : g7IndData06_3.length = 25 := by decide
-  have hl4 : g7IndData06_4.length = 25 := by decide
-  have hl5 : g7IndData06_5.length = 25 := by decide
-  have hl6 : g7IndData06_6.length = 25 := by decide
-  have hl7 : g7IndData06_7.length = 25 := by decide
-  have hl8 : g7IndData06_8.length = 25 := by decide
-  have hl9 : g7IndData06_9.length = 25 := by decide
-  have hl10 : g7IndData06_10.length = 25 := by decide
-  have hl11 : g7IndData06_11.length = 25 := by decide
-  have hl12 : g7IndData06_12.length = 25 := by decide
-  have hl13 : g7IndData06_13.length = 25 := by decide
-  have hl14 : g7IndData06_14.length = 25 := by decide
-  have hl15 : g7IndData06_15.length = 25 := by decide
-  have hl16 : g7IndData06_16.length = 9 := by decide
+  have hl0 : g7IndData06_0.length = 25 := by decide +kernel
+  have hl1 : g7IndData06_1.length = 25 := by decide +kernel
+  have hl2 : g7IndData06_2.length = 25 := by decide +kernel
+  have hl3 : g7IndData06_3.length = 25 := by decide +kernel
+  have hl4 : g7IndData06_4.length = 25 := by decide +kernel
+  have hl5 : g7IndData06_5.length = 25 := by decide +kernel
+  have hl6 : g7IndData06_6.length = 25 := by decide +kernel
+  have hl7 : g7IndData06_7.length = 25 := by decide +kernel
+  have hl8 : g7IndData06_8.length = 25 := by decide +kernel
+  have hl9 : g7IndData06_9.length = 25 := by decide +kernel
+  have hl10 : g7IndData06_10.length = 25 := by decide +kernel
+  have hl11 : g7IndData06_11.length = 25 := by decide +kernel
+  have hl12 : g7IndData06_12.length = 25 := by decide +kernel
+  have hl13 : g7IndData06_13.length = 25 := by decide +kernel
+  have hl14 : g7IndData06_14.length = 25 := by decide +kernel
+  have hl15 : g7IndData06_15.length = 25 := by decide +kernel
+  have hl16 : g7IndData06_16.length = 9 := by decide +kernel
   simp only [g7IndData06, List.length_append, hl0, hl1, hl2, hl3, hl4, hl5, hl6, hl7, hl8, hl9, hl10, hl11, hl12, hl13, hl14, hl15, hl16]
 
 set_option maxHeartbeats 4000000 in
 theorem g7IndShard06_ok : checkExtSlice 2364 g7IndData06 = true := by
-  have hl0 : g7IndData06_0.length = 25 := by decide
-  have hl1 : g7IndData06_1.length = 25 := by decide
-  have hl2 : g7IndData06_2.length = 25 := by decide
-  have hl3 : g7IndData06_3.length = 25 := by decide
-  have hl4 : g7IndData06_4.length = 25 := by decide
-  have hl5 : g7IndData06_5.length = 25 := by decide
-  have hl6 : g7IndData06_6.length = 25 := by decide
-  have hl7 : g7IndData06_7.length = 25 := by decide
-  have hl8 : g7IndData06_8.length = 25 := by decide
-  have hl9 : g7IndData06_9.length = 25 := by decide
-  have hl10 : g7IndData06_10.length = 25 := by decide
-  have hl11 : g7IndData06_11.length = 25 := by decide
-  have hl12 : g7IndData06_12.length = 25 := by decide
-  have hl13 : g7IndData06_13.length = 25 := by decide
-  have hl14 : g7IndData06_14.length = 25 := by decide
-  have hl15 : g7IndData06_15.length = 25 := by decide
-  have hc0 : checkExtSlice 2364 g7IndData06_0 = true := by decide
-  have hc1 : checkExtSlice 2389 g7IndData06_1 = true := by decide
-  have hc2 : checkExtSlice 2414 g7IndData06_2 = true := by decide
-  have hc3 : checkExtSlice 2439 g7IndData06_3 = true := by decide
-  have hc4 : checkExtSlice 2464 g7IndData06_4 = true := by decide
-  have hc5 : checkExtSlice 2489 g7IndData06_5 = true := by decide
-  have hc6 : checkExtSlice 2514 g7IndData06_6 = true := by decide
-  have hc7 : checkExtSlice 2539 g7IndData06_7 = true := by decide
-  have hc8 : checkExtSlice 2564 g7IndData06_8 = true := by decide
-  have hc9 : checkExtSlice 2589 g7IndData06_9 = true := by decide
-  have hc10 : checkExtSlice 2614 g7IndData06_10 = true := by decide
-  have hc11 : checkExtSlice 2639 g7IndData06_11 = true := by decide
-  have hc12 : checkExtSlice 2664 g7IndData06_12 = true := by decide
-  have hc13 : checkExtSlice 2689 g7IndData06_13 = true := by decide
-  have hc14 : checkExtSlice 2714 g7IndData06_14 = true := by decide
-  have hc15 : checkExtSlice 2739 g7IndData06_15 = true := by decide
-  have hc16 : checkExtSlice 2764 g7IndData06_16 = true := by decide
+  have hl0 : g7IndData06_0.length = 25 := by decide +kernel
+  have hl1 : g7IndData06_1.length = 25 := by decide +kernel
+  have hl2 : g7IndData06_2.length = 25 := by decide +kernel
+  have hl3 : g7IndData06_3.length = 25 := by decide +kernel
+  have hl4 : g7IndData06_4.length = 25 := by decide +kernel
+  have hl5 : g7IndData06_5.length = 25 := by decide +kernel
+  have hl6 : g7IndData06_6.length = 25 := by decide +kernel
+  have hl7 : g7IndData06_7.length = 25 := by decide +kernel
+  have hl8 : g7IndData06_8.length = 25 := by decide +kernel
+  have hl9 : g7IndData06_9.length = 25 := by decide +kernel
+  have hl10 : g7IndData06_10.length = 25 := by decide +kernel
+  have hl11 : g7IndData06_11.length = 25 := by decide +kernel
+  have hl12 : g7IndData06_12.length = 25 := by decide +kernel
+  have hl13 : g7IndData06_13.length = 25 := by decide +kernel
+  have hl14 : g7IndData06_14.length = 25 := by decide +kernel
+  have hl15 : g7IndData06_15.length = 25 := by decide +kernel
+  have hc0 : checkExtSlice 2364 g7IndData06_0 = true := by decide +kernel
+  have hc1 : checkExtSlice 2389 g7IndData06_1 = true := by decide +kernel
+  have hc2 : checkExtSlice 2414 g7IndData06_2 = true := by decide +kernel
+  have hc3 : checkExtSlice 2439 g7IndData06_3 = true := by decide +kernel
+  have hc4 : checkExtSlice 2464 g7IndData06_4 = true := by decide +kernel
+  have hc5 : checkExtSlice 2489 g7IndData06_5 = true := by decide +kernel
+  have hc6 : checkExtSlice 2514 g7IndData06_6 = true := by decide +kernel
+  have hc7 : checkExtSlice 2539 g7IndData06_7 = true := by decide +kernel
+  have hc8 : checkExtSlice 2564 g7IndData06_8 = true := by decide +kernel
+  have hc9 : checkExtSlice 2589 g7IndData06_9 = true := by decide +kernel
+  have hc10 : checkExtSlice 2614 g7IndData06_10 = true := by decide +kernel
+  have hc11 : checkExtSlice 2639 g7IndData06_11 = true := by decide +kernel
+  have hc12 : checkExtSlice 2664 g7IndData06_12 = true := by decide +kernel
+  have hc13 : checkExtSlice 2689 g7IndData06_13 = true := by decide +kernel
+  have hc14 : checkExtSlice 2714 g7IndData06_14 = true := by decide +kernel
+  have hc15 : checkExtSlice 2739 g7IndData06_15 = true := by decide +kernel
+  have hc16 : checkExtSlice 2764 g7IndData06_16 = true := by decide +kernel
   rw [g7IndData06]
   simp only [checkExtSlice_append, List.length_append, hl0, hl1, hl2, hl3, hl4, hl5, hl6, hl7, hl8, hl9, hl10, hl11, hl12, hl13, hl14, hl15]
   change ((((((((((((((((checkExtSlice 2364 g7IndData06_0 && checkExtSlice 2389 g7IndData06_1) && checkExtSlice 2414 g7IndData06_2) && checkExtSlice 2439 g7IndData06_3) && checkExtSlice 2464 g7IndData06_4) && checkExtSlice 2489 g7IndData06_5) && checkExtSlice 2514 g7IndData06_6) && checkExtSlice 2539 g7IndData06_7) && checkExtSlice 2564 g7IndData06_8) && checkExtSlice 2589 g7IndData06_9) && checkExtSlice 2614 g7IndData06_10) && checkExtSlice 2639 g7IndData06_11) && checkExtSlice 2664 g7IndData06_12) && checkExtSlice 2689 g7IndData06_13) && checkExtSlice 2714 g7IndData06_14) && checkExtSlice 2739 g7IndData06_15) && checkExtSlice 2764 g7IndData06_16) = true

@@ -126,18 +126,18 @@
     },
     {
       "path": "CubicGirth/fidelity.json",
-      "source_sha256": "b2a1486a5e3eb5c0f02f699fc09d3a1c758b14519329dadfbf9a390211c228dd",
-      "source_lines": 86,
-      "reader_sha256": "ea3cee1aaf7a728a9be438ba6a3895552233c8aac967d1d651f5557b4a55773d",
-      "reader_lines": 71,
+      "source_sha256": "ac2bd7b9c672dfc1833f69fad86657b50de4351ca591a784418a2c6b75a40231",
+      "source_lines": 120,
+      "reader_sha256": "93aafa319e9e8d53f6a78163beda46342c567ff2899c1332cfc0083fe5717a91",
+      "reader_lines": 88,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "CubicGirth/receipt.json",
-      "source_sha256": "5ef7a2ea6a5ca34393d3801ef81f517557c21de83c2375123d4d12279195e9dd",
-      "source_lines": 4416,
-      "reader_sha256": "16184e868cafd433c3326daaa17259fb987cb1fa8b72a0cd62bf0419cb4d1fa9",
-      "reader_lines": 4335,
+      "source_sha256": "8431afa596e6e7554eb27fa047001eb25a9b4a40eb2319db270ced1b2cea7c2e",
+      "source_lines": 9628,
+      "reader_sha256": "9ae3634402940e0738990b3b5fd0fcaba2830fc548ab9910d4f7c3cf60de442c",
+      "reader_lines": 9531,
       "summary": "standalone reader metadata export"
     },
     {
@@ -176,13 +176,6 @@
       "reader_sha256": "e5cb09003227c892d7aec92da224d0242d80c5c7e5d6001f96e612b6f4281255",
       "reader_lines": 156,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "5b2489c0fcb61fb897649a426150943de5586fdc960a5922421d214eb74a760e",
-      "source_lines": 10,
-      "reader_sha256": "ddb41d3917ca670b55dbfd9964c199b8dda467e81235591180cafcded35a82fb",
-      "reader_lines": 11
     }
   ]
 }

@@ -9,22 +9,256 @@ set_option autoImplicit false
 namespace CubicGirth
 
 set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c0 : checkG7Range 739 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c1 : checkG7Range 740 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c2 : checkG7Range 741 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c3 : checkG7Range 742 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c4 : checkG7Range 743 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c5 : checkG7Range 744 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c6 : checkG7Range 745 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c7 : checkG7Range 746 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c8 : checkG7Range 747 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c9 : checkG7Range 748 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c10 : checkG7Range 749 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c11 : checkG7Range 750 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c12 : checkG7Range 751 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c13 : checkG7Range 752 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c14 : checkG7Range 753 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c15 : checkG7Range 754 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c16 : checkG7Range 755 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c17 : checkG7Range 756 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c18 : checkG7Range 757 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c19 : checkG7Range 758 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c20 : checkG7Range 759 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c21 : checkG7Range 760 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c22 : checkG7Range 761 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c23 : checkG7Range 762 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c24 : checkG7Range 763 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c25 : checkG7Range 764 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c26 : checkG7Range 765 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c27 : checkG7Range 766 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c28 : checkG7Range 767 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c29 : checkG7Range 768 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c30 : checkG7Range 769 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c31 : checkG7Range 770 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c32 : checkG7Range 771 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c33 : checkG7Range 772 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c34 : checkG7Range 773 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c35 : checkG7Range 774 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c36 : checkG7Range 775 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c37 : checkG7Range 776 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c38 : checkG7Range 777 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c39 : checkG7Range 778 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c40 : checkG7Range 779 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c41 : checkG7Range 780 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c42 : checkG7Range 781 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c43 : checkG7Range 782 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c44 : checkG7Range 783 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c45 : checkG7Range 784 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c46 : checkG7Range 785 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c47 : checkG7Range 786 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c48 : checkG7Range 787 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c49 : checkG7Range 788 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c50 : checkG7Range 789 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c51 : checkG7Range 790 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c52 : checkG7Range 791 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c53 : checkG7Range 792 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c54 : checkG7Range 793 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c55 : checkG7Range 794 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c56 : checkG7Range 795 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c57 : checkG7Range 796 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c58 : checkG7Range 797 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c59 : checkG7Range 798 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c60 : checkG7Range 799 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c61 : checkG7Range 800 1 = true := by decide +kernel
+
+set_option maxHeartbeats 32000000 in
+theorem g7CertShard011_c62 : checkG7Range 801 1 = true := by decide +kernel
+
 theorem g7CertShard011_ok : checkG7Range 739 63 = true := by
-  have h0 : checkG7Range 739 8 = true := by decide
-  have h1 : checkG7Range 747 8 = true := by decide
-  have h2 : checkG7Range 755 8 = true := by decide
-  have h3 : checkG7Range 763 8 = true := by decide
-  have h4 : checkG7Range 771 8 = true := by decide
-  have h5 : checkG7Range 779 8 = true := by decide
-  have h6 : checkG7Range 787 8 = true := by decide
-  have h7 : checkG7Range 795 7 = true := by decide
-  have s6 : checkG7Range 787 15 = true := by rw [show (15 : ℕ) = 8 + 7 from rfl, checkG7Range_add, show 787 + 8 = 795 from rfl, h6, h7]; rfl
-  have s5 : checkG7Range 779 23 = true := by rw [show (23 : ℕ) = 8 + 15 from rfl, checkG7Range_add, show 779 + 8 = 787 from rfl, h5, s6]; rfl
-  have s4 : checkG7Range 771 31 = true := by rw [show (31 : ℕ) = 8 + 23 from rfl, checkG7Range_add, show 771 + 8 = 779 from rfl, h4, s5]; rfl
-  have s3 : checkG7Range 763 39 = true := by rw [show (39 : ℕ) = 8 + 31 from rfl, checkG7Range_add, show 763 + 8 = 771 from rfl, h3, s4]; rfl
-  have s2 : checkG7Range 755 47 = true := by rw [show (47 : ℕ) = 8 + 39 from rfl, checkG7Range_add, show 755 + 8 = 763 from rfl, h2, s3]; rfl
-  have s1 : checkG7Range 747 55 = true := by rw [show (55 : ℕ) = 8 + 47 from rfl, checkG7Range_add, show 747 + 8 = 755 from rfl, h1, s2]; rfl
-  rw [show (63 : ℕ) = 8 + 55 from rfl, checkG7Range_add, show 739 + 8 = 747 from rfl, h0, s1]
-  rfl
+  have s61 : checkG7Range 800 2 = true := by rw [show (2 : ℕ) = 1 + 1 from rfl, checkG7Range_add, show 800 + 1 = 801 from rfl, g7CertShard011_c61, g7CertShard011_c62]; rfl
+  have s60 : checkG7Range 799 3 = true := by rw [show (3 : ℕ) = 1 + 2 from rfl, checkG7Range_add, show 799 + 1 = 800 from rfl, g7CertShard011_c60, s61]; rfl
+  have s59 : checkG7Range 798 4 = true := by rw [show (4 : ℕ) = 1 + 3 from rfl, checkG7Range_add, show 798 + 1 = 799 from rfl, g7CertShard011_c59, s60]; rfl
+  have s58 : checkG7Range 797 5 = true := by rw [show (5 : ℕ) = 1 + 4 from rfl, checkG7Range_add, show 797 + 1 = 798 from rfl, g7CertShard011_c58, s59]; rfl
+  have s57 : checkG7Range 796 6 = true := by rw [show (6 : ℕ) = 1 + 5 from rfl, checkG7Range_add, show 796 + 1 = 797 from rfl, g7CertShard011_c57, s58]; rfl
+  have s56 : checkG7Range 795 7 = true := by rw [show (7 : ℕ) = 1 + 6 from rfl, checkG7Range_add, show 795 + 1 = 796 from rfl, g7CertShard011_c56, s57]; rfl
+  have s55 : checkG7Range 794 8 = true := by rw [show (8 : ℕ) = 1 + 7 from rfl, checkG7Range_add, show 794 + 1 = 795 from rfl, g7CertShard011_c55, s56]; rfl
+  have s54 : checkG7Range 793 9 = true := by rw [show (9 : ℕ) = 1 + 8 from rfl, checkG7Range_add, show 793 + 1 = 794 from rfl, g7CertShard011_c54, s55]; rfl
+  have s53 : checkG7Range 792 10 = true := by rw [show (10 : ℕ) = 1 + 9 from rfl, checkG7Range_add, show 792 + 1 = 793 from rfl, g7CertShard011_c53, s54]; rfl
+  have s52 : checkG7Range 791 11 = true := by rw [show (11 : ℕ) = 1 + 10 from rfl, checkG7Range_add, show 791 + 1 = 792 from rfl, g7CertShard011_c52, s53]; rfl
+  have s51 : checkG7Range 790 12 = true := by rw [show (12 : ℕ) = 1 + 11 from rfl, checkG7Range_add, show 790 + 1 = 791 from rfl, g7CertShard011_c51, s52]; rfl
+  have s50 : checkG7Range 789 13 = true := by rw [show (13 : ℕ) = 1 + 12 from rfl, checkG7Range_add, show 789 + 1 = 790 from rfl, g7CertShard011_c50, s51]; rfl
+  have s49 : checkG7Range 788 14 = true := by rw [show (14 : ℕ) = 1 + 13 from rfl, checkG7Range_add, show 788 + 1 = 789 from rfl, g7CertShard011_c49, s50]; rfl
+  have s48 : checkG7Range 787 15 = true := by rw [show (15 : ℕ) = 1 + 14 from rfl, checkG7Range_add, show 787 + 1 = 788 from rfl, g7CertShard011_c48, s49]; rfl
+  have s47 : checkG7Range 786 16 = true := by rw [show (16 : ℕ) = 1 + 15 from rfl, checkG7Range_add, show 786 + 1 = 787 from rfl, g7CertShard011_c47, s48]; rfl
+  have s46 : checkG7Range 785 17 = true := by rw [show (17 : ℕ) = 1 + 16 from rfl, checkG7Range_add, show 785 + 1 = 786 from rfl, g7CertShard011_c46, s47]; rfl
+  have s45 : checkG7Range 784 18 = true := by rw [show (18 : ℕ) = 1 + 17 from rfl, checkG7Range_add, show 784 + 1 = 785 from rfl, g7CertShard011_c45, s46]; rfl
+  have s44 : checkG7Range 783 19 = true := by rw [show (19 : ℕ) = 1 + 18 from rfl, checkG7Range_add, show 783 + 1 = 784 from rfl, g7CertShard011_c44, s45]; rfl
+  have s43 : checkG7Range 782 20 = true := by rw [show (20 : ℕ) = 1 + 19 from rfl, checkG7Range_add, show 782 + 1 = 783 from rfl, g7CertShard011_c43, s44]; rfl
+  have s42 : checkG7Range 781 21 = true := by rw [show (21 : ℕ) = 1 + 20 from rfl, checkG7Range_add, show 781 + 1 = 782 from rfl, g7CertShard011_c42, s43]; rfl
+  have s41 : checkG7Range 780 22 = true := by rw [show (22 : ℕ) = 1 + 21 from rfl, checkG7Range_add, show 780 + 1 = 781 from rfl, g7CertShard011_c41, s42]; rfl
+  have s40 : checkG7Range 779 23 = true := by rw [show (23 : ℕ) = 1 + 22 from rfl, checkG7Range_add, show 779 + 1 = 780 from rfl, g7CertShard011_c40, s41]; rfl
+  have s39 : checkG7Range 778 24 = true := by rw [show (24 : ℕ) = 1 + 23 from rfl, checkG7Range_add, show 778 + 1 = 779 from rfl, g7CertShard011_c39, s40]; rfl
+  have s38 : checkG7Range 777 25 = true := by rw [show (25 : ℕ) = 1 + 24 from rfl, checkG7Range_add, show 777 + 1 = 778 from rfl, g7CertShard011_c38, s39]; rfl
+  have s37 : checkG7Range 776 26 = true := by rw [show (26 : ℕ) = 1 + 25 from rfl, checkG7Range_add, show 776 + 1 = 777 from rfl, g7CertShard011_c37, s38]; rfl
+  have s36 : checkG7Range 775 27 = true := by rw [show (27 : ℕ) = 1 + 26 from rfl, checkG7Range_add, show 775 + 1 = 776 from rfl, g7CertShard011_c36, s37]; rfl
+  have s35 : checkG7Range 774 28 = true := by rw [show (28 : ℕ) = 1 + 27 from rfl, checkG7Range_add, show 774 + 1 = 775 from rfl, g7CertShard011_c35, s36]; rfl
+  have s34 : checkG7Range 773 29 = true := by rw [show (29 : ℕ) = 1 + 28 from rfl, checkG7Range_add, show 773 + 1 = 774 from rfl, g7CertShard011_c34, s35]; rfl
+  have s33 : checkG7Range 772 30 = true := by rw [show (30 : ℕ) = 1 + 29 from rfl, checkG7Range_add, show 772 + 1 = 773 from rfl, g7CertShard011_c33, s34]; rfl
+  have s32 : checkG7Range 771 31 = true := by rw [show (31 : ℕ) = 1 + 30 from rfl, checkG7Range_add, show 771 + 1 = 772 from rfl, g7CertShard011_c32, s33]; rfl
+  have s31 : checkG7Range 770 32 = true := by rw [show (32 : ℕ) = 1 + 31 from rfl, checkG7Range_add, show 770 + 1 = 771 from rfl, g7CertShard011_c31, s32]; rfl
+  have s30 : checkG7Range 769 33 = true := by rw [show (33 : ℕ) = 1 + 32 from rfl, checkG7Range_add, show 769 + 1 = 770 from rfl, g7CertShard011_c30, s31]; rfl
+  have s29 : checkG7Range 768 34 = true := by rw [show (34 : ℕ) = 1 + 33 from rfl, checkG7Range_add, show 768 + 1 = 769 from rfl, g7CertShard011_c29, s30]; rfl
+  have s28 : checkG7Range 767 35 = true := by rw [show (35 : ℕ) = 1 + 34 from rfl, checkG7Range_add, show 767 + 1 = 768 from rfl, g7CertShard011_c28, s29]; rfl
+  have s27 : checkG7Range 766 36 = true := by rw [show (36 : ℕ) = 1 + 35 from rfl, checkG7Range_add, show 766 + 1 = 767 from rfl, g7CertShard011_c27, s28]; rfl
+  have s26 : checkG7Range 765 37 = true := by rw [show (37 : ℕ) = 1 + 36 from rfl, checkG7Range_add, show 765 + 1 = 766 from rfl, g7CertShard011_c26, s27]; rfl
+  have s25 : checkG7Range 764 38 = true := by rw [show (38 : ℕ) = 1 + 37 from rfl, checkG7Range_add, show 764 + 1 = 765 from rfl, g7CertShard011_c25, s26]; rfl
+  have s24 : checkG7Range 763 39 = true := by rw [show (39 : ℕ) = 1 + 38 from rfl, checkG7Range_add, show 763 + 1 = 764 from rfl, g7CertShard011_c24, s25]; rfl
+  have s23 : checkG7Range 762 40 = true := by rw [show (40 : ℕ) = 1 + 39 from rfl, checkG7Range_add, show 762 + 1 = 763 from rfl, g7CertShard011_c23, s24]; rfl
+  have s22 : checkG7Range 761 41 = true := by rw [show (41 : ℕ) = 1 + 40 from rfl, checkG7Range_add, show 761 + 1 = 762 from rfl, g7CertShard011_c22, s23]; rfl
+  have s21 : checkG7Range 760 42 = true := by rw [show (42 : ℕ) = 1 + 41 from rfl, checkG7Range_add, show 760 + 1 = 761 from rfl, g7CertShard011_c21, s22]; rfl
+  have s20 : checkG7Range 759 43 = true := by rw [show (43 : ℕ) = 1 + 42 from rfl, checkG7Range_add, show 759 + 1 = 760 from rfl, g7CertShard011_c20, s21]; rfl
+  have s19 : checkG7Range 758 44 = true := by rw [show (44 : ℕ) = 1 + 43 from rfl, checkG7Range_add, show 758 + 1 = 759 from rfl, g7CertShard011_c19, s20]; rfl
+  have s18 : checkG7Range 757 45 = true := by rw [show (45 : ℕ) = 1 + 44 from rfl, checkG7Range_add, show 757 + 1 = 758 from rfl, g7CertShard011_c18, s19]; rfl
+  have s17 : checkG7Range 756 46 = true := by rw [show (46 : ℕ) = 1 + 45 from rfl, checkG7Range_add, show 756 + 1 = 757 from rfl, g7CertShard011_c17, s18]; rfl
+  have s16 : checkG7Range 755 47 = true := by rw [show (47 : ℕ) = 1 + 46 from rfl, checkG7Range_add, show 755 + 1 = 756 from rfl, g7CertShard011_c16, s17]; rfl
+  have s15 : checkG7Range 754 48 = true := by rw [show (48 : ℕ) = 1 + 47 from rfl, checkG7Range_add, show 754 + 1 = 755 from rfl, g7CertShard011_c15, s16]; rfl
+  have s14 : checkG7Range 753 49 = true := by rw [show (49 : ℕ) = 1 + 48 from rfl, checkG7Range_add, show 753 + 1 = 754 from rfl, g7CertShard011_c14, s15]; rfl
+  have s13 : checkG7Range 752 50 = true := by rw [show (50 : ℕ) = 1 + 49 from rfl, checkG7Range_add, show 752 + 1 = 753 from rfl, g7CertShard011_c13, s14]; rfl
+  have s12 : checkG7Range 751 51 = true := by rw [show (51 : ℕ) = 1 + 50 from rfl, checkG7Range_add, show 751 + 1 = 752 from rfl, g7CertShard011_c12, s13]; rfl
+  have s11 : checkG7Range 750 52 = true := by rw [show (52 : ℕ) = 1 + 51 from rfl, checkG7Range_add, show 750 + 1 = 751 from rfl, g7CertShard011_c11, s12]; rfl
+  have s10 : checkG7Range 749 53 = true := by rw [show (53 : ℕ) = 1 + 52 from rfl, checkG7Range_add, show 749 + 1 = 750 from rfl, g7CertShard011_c10, s11]; rfl
+  have s9 : checkG7Range 748 54 = true := by rw [show (54 : ℕ) = 1 + 53 from rfl, checkG7Range_add, show 748 + 1 = 749 from rfl, g7CertShard011_c9, s10]; rfl
+  have s8 : checkG7Range 747 55 = true := by rw [show (55 : ℕ) = 1 + 54 from rfl, checkG7Range_add, show 747 + 1 = 748 from rfl, g7CertShard011_c8, s9]; rfl
+  have s7 : checkG7Range 746 56 = true := by rw [show (56 : ℕ) = 1 + 55 from rfl, checkG7Range_add, show 746 + 1 = 747 from rfl, g7CertShard011_c7, s8]; rfl
+  have s6 : checkG7Range 745 57 = true := by rw [show (57 : ℕ) = 1 + 56 from rfl, checkG7Range_add, show 745 + 1 = 746 from rfl, g7CertShard011_c6, s7]; rfl
+  have s5 : checkG7Range 744 58 = true := by rw [show (58 : ℕ) = 1 + 57 from rfl, checkG7Range_add, show 744 + 1 = 745 from rfl, g7CertShard011_c5, s6]; rfl
+  have s4 : checkG7Range 743 59 = true := by rw [show (59 : ℕ) = 1 + 58 from rfl, checkG7Range_add, show 743 + 1 = 744 from rfl, g7CertShard011_c4, s5]; rfl
+  have s3 : checkG7Range 742 60 = true := by rw [show (60 : ℕ) = 1 + 59 from rfl, checkG7Range_add, show 742 + 1 = 743 from rfl, g7CertShard011_c3, s4]; rfl
+  have s2 : checkG7Range 741 61 = true := by rw [show (61 : ℕ) = 1 + 60 from rfl, checkG7Range_add, show 741 + 1 = 742 from rfl, g7CertShard011_c2, s3]; rfl
+  have s1 : checkG7Range 740 62 = true := by rw [show (62 : ℕ) = 1 + 61 from rfl, checkG7Range_add, show 740 + 1 = 741 from rfl, g7CertShard011_c1, s2]; rfl
+  rw [show (63 : ℕ) = 1 + 62 from rfl, checkG7Range_add, show 739 + 1 = 740 from rfl, g7CertShard011_c0, s1]; rfl
 
 end CubicGirth
