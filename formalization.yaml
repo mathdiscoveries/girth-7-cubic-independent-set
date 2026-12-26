@@ -99,6 +99,57 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Historical background: introduces the 30-vertex Tutte-Coxeter (3,8)-cage H_{3,8}."
+  - title: "Extremal regular graphs: independent sets and graph homomorphisms"
+    authors:
+      - "Yufei Zhao"
+    id: "doi:10.4169/amer.math.monthly.124.9.827"
+    type: paper
+    location: "Amer. Math. Monthly 124 (2017), no. 9, 827; arXiv:1610.09210"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey of the extremal problem for regular graphs. Its section on girth records the results of Perarnau and Perkins for cubic graphs and no bound at girth 7. Section 9.5 of the arXiv version read."
+  - title: "Extremal regular graphs: the case of the infinite regular tree"
+    authors:
+      - "Péter Csikvári"
+    id: "arXiv:1612.01295"
+    type: paper
+    location: "arXiv:1612.01295 (2016)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The closing section, after citing the two girth results of Perarnau and Perkins, says that the author \"would not be surprised\" if the Tutte-Coxeter graph were the maximizer of the number of independent sets at girth at least 7. This is the extremal graph of the conjecture that this package approaches; no bound at girth 7 is proved there. Closing section read."
+  - title: "Tight bounds on the coefficients of partition functions via stability"
+    authors:
+      - "Ewan Davies"
+      - "Matthew Jenssen"
+      - "Will Perkins"
+      - "Barnaby Roberts"
+    id: "doi:10.1016/j.jcta.2018.06.005"
+    type: paper
+    location: "J. Combin. Theory Ser. A (2018); arXiv:1704.07784"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Proves stability of the Heawood occupancy bound for cubic graphs of girth at least 5 (Proposition 20) and tight bounds on the number of independent sets of a given size there. Nothing is stated at girth 7. Passages on girth read."
+  - title: "A proof of the Upper Matching Conjecture for large graphs"
+    authors:
+      - "Ewan Davies"
+      - "Matthew Jenssen"
+      - "Will Perkins"
+    id: "arXiv:2004.06695"
+    type: paper
+    location: "J. Combin. Theory Ser. B (2021); arXiv:2004.06695"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Gives evidence toward the same conjecture: by cluster expansion, Moore graphs of even girth maximize the number of independent sets of size k <= eps n (Theorem 7). The constant eps is not explicit, and the total count is not bounded. Sections 1, 2 and 6 read."
+  - title: "Counting without sampling. New algorithms for enumeration problems using statistical physics"
+    authors:
+      - "Antar Bandyopadhyay"
+      - "David Gamarnik"
+    id: "arXiv:math/0510471"
+    type: paper
+    location: "arXiv:math/0510471 (2005)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Determines the growth rate of the number of independent sets in regular graphs as the girth grows without bound (about 1.545^n for cubic graphs, Theorem 3). It is an asymptotic limit, not an extremal bound at a fixed girth such as 7. Abstract, introduction and Theorem 3 read."
 
 related_formalizations: []
 
