@@ -80,7 +80,7 @@ def make_hero(out_path: Path) -> None:
     ax1.spines['top'].set_visible(False)
     ax1.spines['right'].set_visible(False)
 
-    ax1.text(gap_h * 1.18, 0, f'+{math.ceil(gap_h * 100) / 100:.2f}', va='center', ha='left',
+    ax1.text(gap_h * 1.18, 0, f'+{gap_h:.2f}', va='center', ha='left',
              fontsize=8.3, fontweight='bold', color=SLATE)
     ax1.text(d7 * 1.22, 1, r'$\leq +8.59$ ($99.53\%$ closed)', va='center', ha='left',
              fontsize=8.3, fontweight='bold', color=NAVY)
@@ -109,7 +109,7 @@ def make_hero(out_path: Path) -> None:
          '$|\\mathrm{Aut}(T_3)|=3072$,\n16 ind. + 128 cert. shards'),
         (0.55, 0.06, 5.50, 0.86, '#EAF2FB', NAVY,
          'MVT Telescoping + Rational $\\mathrm{atanh}$ Log Bounds',
-         'Thms. 2 & 3 + Prop. 4 $i(H_{3,8}) = 476{,}187$ (358 Lean decls)'),
+         'Thms. 2 & 3 + Prop. 4 $i(H_{3,8}) = 476{,}187$ (5,555 Lean decls)'),
     ]
     for x, y, w, h, fc, ec, title, sub in boxes:
         ax2.add_patch(mpatches.FancyBboxPatch(

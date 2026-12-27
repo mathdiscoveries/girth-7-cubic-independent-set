@@ -30,7 +30,7 @@ Independently recomputes and certifies:
 """
 
 # Standard Library
-from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, getcontext
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, ROUND_HALF_EVEN, getcontext
 from fractions import Fraction
 import itertools
 import math
@@ -455,7 +455,7 @@ def main() -> None:
     # Table 2: Comparison across extremal cubic girth benchmarks
     tc_count_tex = f'{tc_count_bb:,}'.replace(',', '{,}')
     bench_rows = [
-        f'Heawood $(3,6)$-cage $H_{{3,6}}$ ($g \\ge 5$, \\cite{{perarnau2018}}) & $14$ & ${h_count}$ & ${fmt_dec(ln_h, 8, ROUND_FLOOR)}$ & ${fmt_dec(exp_h, 8, ROUND_FLOOR)}$ & $+{fmt_dec(gap_heawood_tc * Decimal(10**6), 2, ROUND_CEILING)}$ \\\\',
+        f'Heawood $(3,6)$-cage $H_{{3,6}}$ ($g \\ge 5$, \\cite{{perarnau2018}}) & $14$ & ${h_count}$ & ${fmt_dec(ln_h, 8, ROUND_FLOOR)}$ & ${fmt_dec(exp_h, 8, ROUND_FLOOR)}$ & $+{fmt_dec(gap_heawood_tc * Decimal(10**6), 2, ROUND_HALF_EVEN)}$ \\\\',
         f'Theorem~\\ref{{thm:girth7}} ($g \\ge 7$, Lean~4) & all $n$ & --- & $\\le {fmt_dec(f7_upper, 8, ROUND_CEILING)}$ & $\\le {fmt_dec(exp_g7_upper, 8, ROUND_CEILING)}$ & $\\le +{fmt_dec(dec_from_frac(delta7_target) * Decimal(10**6), 2, ROUND_CEILING)}$ \\\\',
         f'Theorem~\\ref{{thm:girth8}} ($g \\ge 8$, Lean~4) & all $n$ & --- & $\\le {fmt_dec(f8_upper, 8, ROUND_CEILING)}$ & $\\le {fmt_dec(exp_g8_upper, 8, ROUND_CEILING)}$ & $\\le +{fmt_dec(dec_from_frac(delta8_target) * Decimal(10**6), 2, ROUND_CEILING)}$ \\\\',
         f'Tutte--Coxeter $(3,8)$-cage $H_{{3,8}}$ (Prop.~\\ref{{prop:tutte-coxeter}}) & $30$ & ${tc_count_tex}$ & ${fmt_dec(ln_tc, 8, ROUND_FLOOR)}$ & ${fmt_dec(exp_tc, 8, ROUND_FLOOR)}$ & $0.00$ \\\\',
