@@ -6,7 +6,7 @@ project:
   description: >-
     For any finite simple graph G on Fin n, let i(G) denote its number of
     independent vertex subsets (including the empty set). This Lean 4 + Mathlib
-    formalization proves 4 of 4 compared main results unconditionally in pure
+    formalization proves 4 compared Lean theorems covering all 3 of 3 main results unconditionally in pure
     kernel with zero external hypotheses: for every finite 3-regular graph G on
     n > 0 vertices with girth at least 7, (1/n) log i(G) <= (1/30) log 476187 +
     0.000008586237239455637230; for girth at least 8, (1/n) log i(G) <= (1/30)
@@ -56,10 +56,10 @@ sources:
       - "Jorik Jooken"
     id: "doi:10.1090/mcom/4121"
     type: paper
-    location: "Math. Comp. 95(360) (2025), 2091-2102; arXiv:2311.05542"
+    location: "Math. Comp. 95(360) (2026), 2091-2102, published online 2025; arXiv:2311.05542"
     relationship: background
     author_endorsement: not-contacted
-    note: "Math. Comp. 95(360) (2025), 2091-2102 (arXiv:2311.05542). Refutes Conjectures 2-5 of Perarnau and Perkins while noting that Conjecture 1 appears to hold."
+    note: "Math. Comp. 95(360) (2026), 2091-2102, published online 2025 (arXiv:2311.05542). Refutes Conjectures 2-5 of Perarnau and Perkins while noting that Conjecture 1 appears to hold."
   - title: "Independent sets, matchings, and occupancy fractions"
     authors:
       - "Ewan Davies"
@@ -80,7 +80,7 @@ sources:
     location: "Combin. Probab. Comput. 10(3) (2001), 219-237"
     relationship: background
     author_endorsement: not-contacted
-    note: "Historical background: extremal independent-set bound for bipartite d-regular graphs via entropy."
+    note: "Historical background: extremal independent-set bound for bipartite d-regular graphs with d >= 1 via entropy."
   - title: "The number of independent sets in a regular graph"
     authors:
       - "Yufei Zhao"
@@ -89,7 +89,7 @@ sources:
     location: "Combin. Probab. Comput. 19(2) (2010), 315-320; arXiv:0909.3354"
     relationship: background
     author_endorsement: not-contacted
-    note: "Historical background: proves the K_{d,d} independent-set bound for all d-regular graphs beyond the bipartite case."
+    note: "Historical background: proves the K_{d,d} independent-set bound for all d-regular graphs with d >= 1, beyond the bipartite case."
   - title: "A family of cubical graphs"
     authors:
       - "W. T. Tutte"
@@ -99,15 +99,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Historical background: introduces the 30-vertex Tutte-Coxeter (3,8)-cage H_{3,8}."
-  - title: "Extremal regular graphs: independent sets and graph homomorphisms"
-    authors:
-      - "Yufei Zhao"
-    id: "doi:10.4169/amer.math.monthly.124.9.827"
-    type: paper
-    location: "Amer. Math. Monthly 124 (2017), no. 9, 827; arXiv:1610.09210"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Survey of the extremal problem for regular graphs. Its section on girth records the results of Perarnau and Perkins for cubic graphs and no bound at girth 7. Section 9.5 of the arXiv version read."
   - title: "Extremal regular graphs: the case of the infinite regular tree"
     authors:
       - "Péter Csikvári"
@@ -125,7 +116,7 @@ sources:
       - "Barnaby Roberts"
     id: "doi:10.1016/j.jcta.2018.06.005"
     type: paper
-    location: "J. Combin. Theory Ser. A (2018); arXiv:1704.07784"
+    location: "J. Combin. Theory Ser. A 160 (2018), 1-30; arXiv:1704.07784"
     relationship: background
     author_endorsement: not-contacted
     note: "Proves stability of the Heawood occupancy bound for cubic graphs of girth at least 5 (Proposition 20) and tight bounds on the number of independent sets of a given size there. Nothing is stated at girth 7. Passages on girth read."
@@ -136,10 +127,19 @@ sources:
       - "Will Perkins"
     id: "arXiv:2004.06695"
     type: paper
-    location: "J. Combin. Theory Ser. B (2021); arXiv:2004.06695"
+    location: "J. Combin. Theory Ser. B 151 (2021), 393-416; arXiv:2004.06695"
     relationship: background
     author_endorsement: not-contacted
-    note: "Gives evidence toward the same conjecture: by cluster expansion, Moore graphs of even girth maximize the number of independent sets of size k <= eps n (Theorem 7). The constant eps is not explicit, and the total count is not bounded. Sections 1, 2 and 6 read."
+    note: "Gives conditional small-size evidence via cluster expansion: for even g >= 4 and d >= 2, if a strictly (d, g)-optimal d-regular graph H exists, then there is eps > 0 such that, among d-regular graphs of girth at least g - 1 on n vertices with |H| dividing n, disjoint copies of H maximize the number of independent sets of every size k <= eps n (Theorem 7). The constant eps is not explicit, and the total count is not bounded. Sections 1, 2 and 6 read."
+  - title: "Extremal regular graphs: independent sets and graph homomorphisms"
+    authors:
+      - "Yufei Zhao"
+    id: "doi:10.4169/amer.math.monthly.124.9.827"
+    type: paper
+    location: "Amer. Math. Monthly 124 (2017), no. 9, 827-843; arXiv:1610.09210"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey of the extremal problem for regular graphs. Its section on girth records the results of Perarnau and Perkins for cubic graphs and no bound at girth 7. Section 9.5 of the arXiv version read."
   - title: "Counting without sampling. New algorithms for enumeration problems using statistical physics"
     authors:
       - "Antar Bandyopadhyay"
@@ -149,12 +149,30 @@ sources:
     location: "arXiv:math/0510471 (2005)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Determines the growth rate of the number of independent sets in regular graphs as the girth grows without bound (about 1.545^n for cubic graphs, Theorem 3). It is an asymptotic limit, not an extremal bound at a fixed girth such as 7. Abstract, introduction and Theorem 3 read."
+    note: "Determines the limiting growth rate of the number of independent sets in r-regular graphs of degree r = 2, 3, 4 and 5 as the girth grows without bound (about 1.545^n for cubic graphs, Theorem 3). It is an asymptotic limit, not an extremal bound at a fixed girth such as 7. Abstract, introduction and Theorem 3 read."
+  - title: "Two Moore graphs with different numbers of independent sets"
+    authors:
+      - "J. Nasser"
+    id: "doi:10.5281/zenodo.25050808"
+    type: paper
+    location: "Zenodo (December 10, 2026, unrefereed)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Unrefereed preprint contradicting the general even-girth form of Perarnau and Perkins Conjecture 1 via two (10,6)-Moore graphs on 182 vertices with different independent-set counts modulo 13 (not independently verified here)."
+  - title: "Maximizing the hard-core occupancy fraction of cubic graphs of girth at least seven up to activity one"
+    authors:
+      - "P. Graham"
+    id: "doi:10.5281/zenodo.25322442"
+    type: paper
+    location: "Hexagon 2612.03373 / Zenodo (December 17, 2026, unrefereed)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Subsequent unrefereed preprint building on this package's depth-3 side types and 5,195 orbits to announce a proof of the (3,8) case of Perarnau and Perkins Conjecture 1 (its Corollary 2), which would give both bounds of this package with zero residual; it credits this package's approximate bound; by its own description, Lean checks the assembly taking graph geometry as a hypothesis, Python certifies the finite inequalities, and the geometry and last integration step are proved by hand (not independently verified here)."
 
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count)."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 compared Lean theorems covering all 3 of 3 main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -164,17 +182,17 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, certificate optimization, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 4 of 4 compared main results declared in Challenge.lean (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. Perarnau and Perkins's Conjecture 1 (exact zero-residual optimality of the Tutte-Coxeter graph) remains open and is not claimed."
+  divergences: "All 4 compared theorems declared in Challenge.lean (girthSevenBound, girthEightBound, tutteCoxeter_exists, and tutteCoxeter_count, covering all 3 of 3 main results) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. Exact zero-residual optimality of the Tutte-Coxeter graph (Perarnau and Perkins Conjecture 1 at (3,8)) is not proved here; unrefereed preprints report a counterexample to the general even-girth conjecture (J. Nasser, doi:10.5281/zenodo.25050808, Dec 2026) and a proof of the (3,8) case building on this work (P. Graham, hexagon:2612.03373 / doi:10.5281/zenodo.25322442, Dec 2026)."
 
 review:
   status: agent-reviewed

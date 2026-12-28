@@ -71,6 +71,26 @@
       "identifier": "https://doi.org/10.1017/S0305004100023720",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jcta.2018.06.005",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4169/amer.math.monthly.124.9.827",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25050808",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25322442",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ]
 }
