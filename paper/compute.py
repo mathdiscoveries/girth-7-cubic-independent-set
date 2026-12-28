@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Deterministic zero-float exact verification script for
-girth-7-cubic-independent-set (Draft 3).
+"""Deterministic verification script for girth-7-cubic-independent-set. It uses
+no binary floats: counts and rational bounds are exact integers and Fractions,
+and decimal values come from 60-digit Decimal arithmetic (with ln and exp).
 
 Scope note: independently recomputes exact witness counts, structural counts,
 rational atanh logarithm enclosures, and the 14-interval rational certificate
 assembly; per-orbit LP and Bernstein polynomial feasibility across all 5,195
 orbits is certified directly inside the pure-kernel Lean 4 library.
 
-Independently recomputes and certifies:
+Independently recomputes and checks:
 1. Exact independent-set counts and independence polynomials for:
    - the 14-vertex Heawood (3, 6)-cage H_{3,6} (i = 458),
    - the 30-vertex Tutte-Coxeter (3, 8)-cage H_{3,8} (i = 476,187), via BOTH
@@ -26,7 +27,7 @@ Independently recomputes and certifies:
      delta_7 <= 0.000008586237239455637230 and
      delta_8 <= 0.000008404413609419833539,
    - gap closure vs Perarnau-Perkins (2018) Corollary 6 (Heawood bound) and
-     outward-safe exponential growth-rate ceilings i(G)^(1/n).
+     growth-rate ceilings i(G)^(1/n), in 60-digit Decimal arithmetic, rounded up.
 """
 
 # Standard Library
@@ -351,12 +352,12 @@ def main() -> None:
     em.check('g7_exact_rational_bound', g7_tot <= fh_lo_r + delta7_target)
     em.check('g8_exact_rational_bound', g8_tot <= fh_lo_r + delta8_target)
 
-    # Exact high-precision Decimal evaluations of log constants
+    # 60-digit Decimal evaluations of log constants
     ln_h = Decimal(h_count).ln() / Decimal(14)
     ln_tc = Decimal(tc_count_bb).ln() / Decimal(30)
     em.check('fh_lower_sound', dec_from_frac(fh_lo_r) <= ln_tc)
 
-    # Exact residuals above true (1/30) ln(476187)
+    # Bounds above (1/30) ln(476187), in 60-digit Decimal arithmetic
     f7_upper = ln_tc + dec_from_frac(delta7_target)
     f8_upper = ln_tc + dec_from_frac(delta8_target)
     exp_h = ln_h.exp()
@@ -406,7 +407,7 @@ def main() -> None:
     em.emit('eps_g7_num', f'{eps7_1e24.numerator:,}'.replace(',', '{,}'))
     em.emit('eps_g8_num', f'{eps8_1e24.numerator:,}'.replace(',', '{,}'))
 
-    # Compare per-interval exact Tutte-Coxeter free-energy increments vs certified bounds
+    # Compare per-interval Tutte-Coxeter free-energy increments vs certified bounds
     def tc_log_p(t: Fraction) -> Decimal:
         val = poly_eval_frac(tc_poly, t)
         return dec_from_frac(val).ln() / Decimal(30)
