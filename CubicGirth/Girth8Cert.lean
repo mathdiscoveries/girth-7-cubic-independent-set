@@ -64,7 +64,7 @@ def g8Certs : Array Deg4IntervalCert := #[
   { A := 7, B := 8, Q := 8, D := 1000000000, u := [136948991, 54139072, 190774336, -202784256, 63254528], nu := #[[-5455964, 14770352, -1505408], [-4098524, 11411368, 11291328], [-5867849, 18613168, 4779776], [-9114646, 29205968, 4128640], [-14792986, 45787592, 1104896], [-2977182, 9434440, 129984], [-3084236, 9341440, 3206272], [-6287915, 19859640, 2297024], [-11803708, 36016544, -717568], [-1336446, 2597040, 2276928], [-4197830, 12401768, 1503296], [-9804182, 28734720, -1812416], [-3001049, 9584200, 92160], [-9957840, 32053984, -10594048], [-9139351, 29356280, -17432448]] }
 ]
 
-/-- Fast trimmed literal table for `g8BranchWeight s m` (returns `[]` for identically zero weights
+/-- Fast trimmed literal table for `g8BranchWeight s m` with `m ∈ {0,1,2}` (returns `[]` for identically zero weights
 so `polyMul` and `g8RowOfTriple` short-circuit immediately). -/
 def g8BWFast (s : Fin 6) (m : ℕ) : List ℤ :=
   match s.val, m with
@@ -76,7 +76,7 @@ def g8BWFast (s : Fin 6) (m : ℕ) : List ℤ :=
   | 5, 0 => [0, 0, 4, 4, 1] | 5, 1 => [0, 4, 2] | 5, 2 => [1]
   | _, _ => []
 
-/-- Fast literal lookup table for `d3InteriorIv m0 m1 m2`. -/
+/-- Fast literal lookup table for `d3InteriorIv m0 m1 m2` for free counts in `{0,1,2}`. -/
 def d3IntIvFast8 (m0 m1 m2 : ℕ) : List ℤ :=
   match m0 + m1 + m2 with
   | 0 => [0, 1]
@@ -87,7 +87,7 @@ def d3IntIvFast8 (m0 m1 m2 : ℕ) : List ℤ :=
   | 5 => [0, 1, 5, 10, 10, 5, 1]
   | _ => [0, 1, 6, 15, 20, 15, 6, 1]
 
-/-- Fast literal lookup table for `d3InteriorI m0 m1 m2` (sorted by `(a ≤ b ≤ c)`). -/
+/-- Fast literal lookup table for `d3InteriorI m0 m1 m2` for free counts in `{0,1,2}` (sorted by `(a ≤ b ≤ c)`). -/
 def d3IntIFast8 (m0 m1 m2 : ℕ) : List ℤ :=
   let x0 := min m0 m1
   let x1 := max m0 m1
@@ -689,7 +689,7 @@ def headUpperRat : ℚ :=
 def fhLowerRat : ℚ :=
   (19 * logDivLoRat 10 2 1 - logDivHiRat 4 524288 476187) / 30
 
-/-- Exact unreduced rational `num / den` (`den > 0`) for fast pure-kernel `decide` comparisons
+/-- Integer pair representing `num / den` when `den > 0`, with positivity proved separately for fast pure-kernel `decide` comparisons
 without `Rat` `Nat.gcd` overhead. -/
 structure QInt where
   num : ℤ

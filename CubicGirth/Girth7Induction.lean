@@ -25,10 +25,10 @@ namespace CubicGirth
 
 open Finset
 
-/-! ## Complete girth-7 `(F, E)` orbit induction (`5,195` canonical orbits)
+/-! ## Complete girth-7 `(F, E)` orbit induction (`5,195` tabulated representatives)
 
 Combines the 16 parallel extension-and-refutation shards `Girth7Ind00..15` with `Girth7Canon`
-to prove by strong induction on `|E|` that every admissible depth-3 leaf configuration `(F, E)`
+to prove by induction on `|E|` that every admissible depth-3 leaf configuration `(F, E)`
 with `E ⊆ F × F` lies in the `Aut(T_3)`-orbit of one of the 5,195 canonical pairs in `canonTree`.
 -/
 

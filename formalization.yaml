@@ -4,8 +4,8 @@ version: "v0.4"
 project:
   name: "Independent-Set Free-Energy Bounds for Cubic Graphs of Girth at Least 7 and 8"
   description: >-
-    For any finite simple graph G on Fin n, let i(G) denote its number of
-    independent vertex subsets (including the empty set). This Lean 4 + Mathlib
+    For simple graphs G on Fin n, i(G) counts independent vertex subsets,
+    including the empty set. This Lean 4 + Mathlib
     formalization proves 4 compared Lean theorems covering all 3 of 3 main results unconditionally in pure
     kernel with zero external hypotheses: for every finite 3-regular graph G on
     n > 0 vertices with girth at least 7, (1/n) log i(G) <= (1/30) log 476187 +
@@ -15,8 +15,8 @@ project:
     3-regular of girth at least 8 with exact independent-set count 476187, so
     such a graph exists. The proof combines oriented-edge mass
     transport, a self-contained depth-2 bound on [0, 1/32], an Aut(T_3)-orbit
-    induction classifying all admissible girth-7 depth-3 leaf configurations
-    into 5195 canonical orbits, and 13 exact homogeneous integer Bernstein
+    induction mapping every admissible girth-7 depth-3 leaf configuration (F, E)
+    with E ⊆ F × F to one of 5,195 tabulated representatives, and 13 exact homogeneous integer Bernstein
     interval certificates covering [1/32, 1]. AI systems generated and checked
     this work. No human mathematician has yet refereed the proof.
     https://mathdiscoveries.org/results/girth-7-cubic-independent-set
@@ -47,9 +47,9 @@ sources:
     id: "doi:10.1016/j.jctb.2018.04.009"
     type: paper
     location: "J. Combin. Theory Ser. B 133 (2018), 211-242; arXiv:1611.01474"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Introduces the local-occupancy linear-programming framework for high-girth cubic graphs, states Conjecture 1 for the Tutte-Coxeter (3,8)-cage, and proves Corollary 6."
+    note: "girthSevenBound and girthEightBound adapt the local-occupancy linear-programming method of Perarnau and Perkins for high-girth cubic graphs. Their paper also states Conjecture 1 for the Tutte-Coxeter (3,8)-cage and proves Corollary 6. Lean proves girthSix_head_bound directly without assuming their Theorem 5."
   - title: "Counterexamples to conjectures on the occupancy fraction of graphs"
     authors:
       - "Stijn Cambie"
@@ -69,9 +69,9 @@ sources:
     id: "doi:10.1112/jlms.12056"
     type: paper
     location: "J. London Math. Soc. 96(1) (2017), 47-66; arXiv:1508.04675"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Introduces the occupancy-fraction linear-programming method for regular graphs."
+    note: "girthSevenBound and girthEightBound adapt the occupancy-fraction linear-programming method of Davies, Jenssen, Perkins and Roberts for regular graphs. weak_duality_from_local_ball derives the occupancy bound from local inequalities."
   - title: "An entropy approach to the hard-core model on bipartite graphs"
     authors:
       - "Jeff Kahn"
@@ -96,9 +96,9 @@ sources:
     id: "doi:10.1017/S0305004100023720"
     type: paper
     location: "Math. Proc. Cambridge Philos. Soc. 43(4) (1947), 459-474"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Historical background: introduces the 30-vertex Tutte-Coxeter (3,8)-cage H_{3,8}."
+    note: "tutteCoxeter_exists uses Tutte’s 30-vertex (3,8)-cage as its witness. For the graph given by the LCF table, tutteCoxeter_count verifies degree 3 and girth at least 8 and establishes the independent-set count 476187."
   - title: "Extremal regular graphs: the case of the infinite regular tree"
     authors:
       - "Péter Csikvári"
@@ -119,7 +119,7 @@ sources:
     location: "J. Combin. Theory Ser. A 160 (2018), 1-30; arXiv:1704.07784"
     relationship: background
     author_endorsement: not-contacted
-    note: "Proves stability of the Heawood occupancy bound for cubic graphs of girth at least 5 (Proposition 20) and tight bounds on the number of independent sets of a given size there. Nothing is stated at girth 7. Passages on girth read."
+    note: "Proves stability of the Heawood occupancy bound for cubic graphs of girth at least 5 (Proposition 20) and, for every ε > 0, tight bounds for sizes k > εn when n is sufficiently large depending on ε and divisible by 14 (Theorem 7). Nothing is stated at girth 7. Passages on girth read."
   - title: "A proof of the Upper Matching Conjecture for large graphs"
     authors:
       - "Ewan Davies"
@@ -172,7 +172,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 compared Lean theorems covering all 3 of 3 main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count)."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 compared Lean theorems covering all 3 of 3 main results unconditionally in pure-kernel Lean 4 (girthSevenBound, girthEightBound, the Tutte-Coxeter witness certification tutteCoxeter_exists, and its explicit-graph form tutteCoxeter_count). CubicGirth/Verify.lean lists the axioms of 5555 declarations; 8 theorems in CubicGirth/Sanity.lean are tests outside that list."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]

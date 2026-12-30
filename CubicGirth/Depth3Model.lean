@@ -206,9 +206,7 @@ theorem polyEvalInt_d3InteriorI (m0 m1 m2 : ℕ) (t : ℝ) :
   simp only [polyEvalInt_add, polyEvalInt_pow, h01, h11]
   ring
 
-/-- Leaf configuration `(F, E)` on `Fin 12`:
-`F : Fin 12 → Bool` marks leaves with no occupied neighbor outside `B_3(v)`,
-`E : Fin 12 → Fin 12 → Bool` is a symmetric loopless adjacency on `Fin 12` (induced on `F`). -/
+/-- `leafFreeW L i j` is true exactly when neither leaf below `w i j` is selected in `L`. -/
 def leafFreeW (L : Fin 12 → Bool) (i : Fin 3) (j : Fin 2) : Bool :=
   !L (leafIdx i j 0) && !L (leafIdx i j 1)
 

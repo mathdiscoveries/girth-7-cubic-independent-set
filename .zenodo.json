@@ -8,7 +8,7 @@
     }
   ],
   "license": "Apache-2.0",
-  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving unconditional upper bounds on (1/n) log i(G) for every finite 3-regular graph G of girth at least 7 (within 8.586237239455637230e-6 of the Tutte-Coxeter free energy (1/30) log 476187) and of girth at least 8 (within 8.404413609419833539e-6), together with the exact 30-vertex Tutte-Coxeter witness count i(H) = 476187. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving unconditional upper bounds on (1/n) log i(G) for every nonempty finite simple 3-regular graph G of girth at least 7 (within 8.586237239455637230e-6 of the Tutte-Coxeter free energy (1/30) log 476187) and of girth at least 8 (within 8.404413609419833539e-6), together with the exact 30-vertex Tutte-Coxeter witness count i(H) = 476187. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "keywords": [
     "Lean 4",
     "Mathlib",
@@ -58,17 +58,17 @@
       "resource_type": "publication-article"
     },
     {
-      "identifier": "https://doi.org/10.1017/S0963548301004631",
+      "identifier": "https://doi.org/10.1017/s0963548301004631",
       "relation": "references",
       "resource_type": "publication-article"
     },
     {
-      "identifier": "https://doi.org/10.1017/S0963548309990538",
+      "identifier": "https://doi.org/10.1017/s0963548309990538",
       "relation": "references",
       "resource_type": "publication-article"
     },
     {
-      "identifier": "https://doi.org/10.1017/S0305004100023720",
+      "identifier": "https://doi.org/10.1017/s0305004100023720",
       "relation": "references",
       "resource_type": "publication-article"
     },

@@ -3,21 +3,296 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "18d92a3ff80ff2611c7abf1b041b2d006a4572ad2dc006d19bafd4c1f1204284",
-      "source_lines": 51,
-      "reader_sha256": "1ef5f7b7b89958753520576cc18f7c160a82030739b625e64b674619bd65f88d",
-      "reader_lines": 96,
-      "summary": "standalone reader metadata export"
+      "path": "Challenge.lean",
+      "source_sha256": "a899ac97bb9a14dd22dee16baa153df3b81764bdc3187a7bba5a190acff52d5f",
+      "source_lines": 102,
+      "reader_sha256": "a899ac97bb9a14dd22dee16baa153df3b81764bdc3187a7bba5a190acff52d5f",
+      "reader_lines": 102,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "350a55a649ad761c545fafd0d6f1682f29f32e3cfd3d306d23a301034bc101d3",
+      "dossier_code_sha256": "192edf97e6c71ccbdb3c0b85f8910b2f617fe6ec8af6bb7848b9f7696ada7eb8",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Bernstein.lean",
+      "source_sha256": "d86f527dd0b31fd12ca15c48d8093e7199b0e712f6c0a081604c071b010c4c98",
+      "source_lines": 330,
+      "reader_sha256": "d86f527dd0b31fd12ca15c48d8093e7199b0e712f6c0a081604c071b010c4c98",
+      "reader_lines": 330,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c7861a7ec04933d9e99cfeeadb89c10a3708252e9cebfea0c263ce996b1f495e",
+      "dossier_code_sha256": "1b33b43f40d398f6c04cdd4d765b0213eee773b0184fa3c68945b5cfbef7a4a5",
+      "dossier_doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Depth2Head.lean",
+      "source_sha256": "7994586d4e4e077a41c4b47c4cd3b235a80de1014fb2470a6024bb702540d560",
+      "source_lines": 980,
+      "reader_sha256": "7994586d4e4e077a41c4b47c4cd3b235a80de1014fb2470a6024bb702540d560",
+      "reader_lines": 980,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "212c12f5df0b7e2f9f440bf49da9aeca0d2ff1b6b2b5c0b129f138b64f31d90f",
+      "dossier_code_sha256": "c9e42e874000ffd2cea348ae26cb0952a9463d9f8e33d1d7d4b3d5610eb1a3fe",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "mod_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          820,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Depth3Model.lean",
+      "source_sha256": "67e1b02e398e2216c4a8c4162a488f7a5d9202858af1bf7bfd81b3c4ce1e1afe",
+      "source_lines": 1108,
+      "reader_sha256": "67e1b02e398e2216c4a8c4162a488f7a5d9202858af1bf7bfd81b3c4ce1e1afe",
+      "reader_lines": 1108,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1cf4518297361a7f51d6b76546dd1b6f39c2f6b4e77549a00486e404595ec5fe",
+      "dossier_code_sha256": "c634b7711eb54b8c261c502d3bd09faad288bdb9854b14835f2d243b004ae3a2",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "mod_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "mod_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          999,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "CubicGirth/Girth7.lean",
-      "source_sha256": "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
+      "source_sha256": "584244df001f6827eb867f524259debe636ad0c2d61c045c6baa466822d813a1",
       "source_lines": 598,
-      "reader_sha256": "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
+      "reader_sha256": "584244df001f6827eb867f524259debe636ad0c2d61c045c6baa466822d813a1",
       "reader_lines": 598,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "fdce891b6b9e57dccb2134eede99379da1c9e10164b7ceefd516bfc8e9cb4576",
+      "dossier_sha256": "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
       "dossier_code_sha256": "8a2f01908769f2873d2e4a4c9afedc10243b7034bf434185da36d812b72a6bba",
       "dossier_doc_slots": [
         [
@@ -45,16 +320,482 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "cfdd09f87da0c55ccc3c1b671a5d0aac3127e7f53522635e1f69dd7c99e2f67a",
+        "fdce891b6b9e57dccb2134eede99379da1c9e10164b7ceefd516bfc8e9cb4576"
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth7Active.lean",
+      "source_sha256": "761b14c09db1d410aa489ac07302b85dbbb795b0a07be140d1b2d528a02a775d",
+      "source_lines": 1929,
+      "reader_sha256": "761b14c09db1d410aa489ac07302b85dbbb795b0a07be140d1b2d528a02a775d",
+      "reader_lines": 1929,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6ce51a77137be292a6c998ec78bd4ddc16714e8d0f0f9ef4d9bfa058ae8adc99",
+      "dossier_code_sha256": "467c9dbfa29d737b0742cff503d32f6ea56dd010cd9a6490473749c82239e163",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "mod_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "mod_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "mod_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          390,
+          false,
+          "decl_doc"
+        ],
+        [
+          418,
+          false,
+          "decl_doc"
+        ],
+        [
+          427,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "mod_doc"
+        ],
+        [
+          873,
+          false,
+          "decl_doc"
+        ],
+        [
+          993,
+          false,
+          "decl_doc"
+        ],
+        [
+          1010,
+          false,
+          "decl_doc"
+        ],
+        [
+          1129,
+          false,
+          "decl_doc"
+        ],
+        [
+          1334,
+          false,
+          "decl_doc"
+        ],
+        [
+          1617,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth7Aut.lean",
+      "source_sha256": "096a7156aae25ddf16e8ea8b798a368c01e0937ee7a25493a22d169df2bd1e7a",
+      "source_lines": 566,
+      "reader_sha256": "096a7156aae25ddf16e8ea8b798a368c01e0937ee7a25493a22d169df2bd1e7a",
+      "reader_lines": 566,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "fbe0e3d42c3626d925540b9bec2afbca28a242a43e9d4d1ada82382a2e3a357b",
+      "dossier_code_sha256": "b240575abee8ada22c8cd6a64c4db9da983da7e5ab1ca5ac4aecd166f08123f7",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth7Canon.lean",
+      "source_sha256": "9bd75195ea20337967a112a2ef1ecd8e1d9af51705914f5a2058d8477457a9c9",
+      "source_lines": 235,
+      "reader_sha256": "9bd75195ea20337967a112a2ef1ecd8e1d9af51705914f5a2058d8477457a9c9",
+      "reader_lines": 235,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4adaad69856958c828fc137aff4718c389e23febc0eaf2e8c697f4c4ab31ddf9",
+      "dossier_code_sha256": "e2ae76f976c843ff5a88d340cac8773bb8112bca5f655543f585db1e6aea0fd0",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth7Cert.lean",
+      "source_sha256": "279049c14891ee3010d63a105df2e76b0a2cca09773c0323e5bccbb0a91a98c8",
+      "source_lines": 282,
+      "reader_sha256": "279049c14891ee3010d63a105df2e76b0a2cca09773c0323e5bccbb0a91a98c8",
+      "reader_lines": 282,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "922cc08e86deda2f5bc01ab1f978236c39facf23d71000a4085349e78a410168",
+      "dossier_code_sha256": "967edab6d19cd68a8dbe4a8e90b40f4d12863499854a84ca4901fe224152cf59",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth7Induction.lean",
+      "source_sha256": "fc4039a05e9074327deb66f596ac0e780691734c4d66ccf297461bd8c1425057",
+      "source_lines": 349,
+      "reader_sha256": "fc4039a05e9074327deb66f596ac0e780691734c4d66ccf297461bd8c1425057",
+      "reader_lines": 349,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a9bca885a953b9cbaa0ede2fa0cc08aaff8f3eb907c43ec5269d5da5c4aea928",
+      "dossier_code_sha256": "bddaeb2de2438d0b2cb4c03fd7e6b50cd1ed17d3f1b5f46195d9e7414c9e8f62",
+      "dossier_doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth7Tree.lean",
+      "source_sha256": "6c52a4cafd326899dbb504f9a3bf43a3700af7d57acfc18093d3856c26032090",
+      "source_lines": 731,
+      "reader_sha256": "6c52a4cafd326899dbb504f9a3bf43a3700af7d57acfc18093d3856c26032090",
+      "reader_lines": 731,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "33144b60e729ccd81210c9a2017706ca7b0dbd372950816f9e3fb6f76514d57f",
+      "dossier_code_sha256": "302de096c501660c78fb7e9d21d56e22832ebc257550fb9afc863f32efaa8698",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "mod_doc"
+        ],
+        [
+          361,
+          false,
+          "mod_doc"
+        ],
+        [
+          485,
+          false,
+          "mod_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ]
       ]
     },
     {
       "path": "CubicGirth/Girth8.lean",
-      "source_sha256": "ebbbd78e0d9a3bb78bdb2abcc1ebedb585c9f1e761512876949379c8ca0e94c4",
+      "source_sha256": "72119b8ed3b61d719403f788e781e00e335102fdab1cd76939382f1da2ecd846",
       "source_lines": 1038,
-      "reader_sha256": "ebbbd78e0d9a3bb78bdb2abcc1ebedb585c9f1e761512876949379c8ca0e94c4",
+      "reader_sha256": "72119b8ed3b61d719403f788e781e00e335102fdab1cd76939382f1da2ecd846",
       "reader_lines": 1038,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "b3e19abd203ec47b574b7a8b5393dd6f4f4f331d019771778d8563d012142ab2",
+      "dossier_sha256": "ebbbd78e0d9a3bb78bdb2abcc1ebedb585c9f1e761512876949379c8ca0e94c4",
       "dossier_code_sha256": "d55fb19855cd269db0f5c74f51c0fa5ceb439fdf73ce9e7385608a56899da552",
       "dossier_doc_slots": [
         [
@@ -122,29 +863,358 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "ebbbd78e0d9a3bb78bdb2abcc1ebedb585c9f1e761512876949379c8ca0e94c4",
+        "b3e19abd203ec47b574b7a8b5393dd6f4f4f331d019771778d8563d012142ab2"
+      ]
+    },
+    {
+      "path": "CubicGirth/Girth8Cert.lean",
+      "source_sha256": "6c649ff583616ae57c225a052773cf58f16f9dfaefb6bf22f55287b868f8e92d",
+      "source_lines": 1016,
+      "reader_sha256": "6c649ff583616ae57c225a052773cf58f16f9dfaefb6bf22f55287b868f8e92d",
+      "reader_lines": 1016,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ff7b9063feca738a3bba071c117e0a9a8b26d212bea20542f5e6b7ae894ebaba",
+      "dossier_code_sha256": "e4933ee940431b65461cd06bd29c324ed726313e15c780107a8454edd9fdb1a4",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          529,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          558,
+          false,
+          "decl_doc"
+        ],
+        [
+          598,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/HardCore.lean",
+      "source_sha256": "55823f5dede96174baf5f5ff889fbfbf01ad18065d8462f346cef9a69b5215d1",
+      "source_lines": 253,
+      "reader_sha256": "55823f5dede96174baf5f5ff889fbfbf01ad18065d8462f346cef9a69b5215d1",
+      "reader_lines": 253,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3742b3b6529174217892ffc79abb63202229d494f5f783acfe92839a02d6ad11",
+      "dossier_code_sha256": "a42541a1df2bc167288fa87a675d7528950f65ac0badb51f75ef3ab4054d25ef",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/LogBounds.lean",
+      "source_sha256": "673f18fdfdc59904bad1d3e2db93d0224f4132c514736f2650f208668f1ce7b9",
+      "source_lines": 191,
+      "reader_sha256": "673f18fdfdc59904bad1d3e2db93d0224f4132c514736f2650f208668f1ce7b9",
+      "reader_lines": 191,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "15c6ebebe68c80f09198159cc0ef67a3608fdc5ae2870564ca85580693050c8a",
+      "dossier_code_sha256": "8fa0a25f1ae3268e06bfd37ea1eaeedb3497ed85ec77d61f2c4eeea92eb5c3a3",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/MassTransport.lean",
+      "source_sha256": "061d98cffca689bfa9b0bcd58cb699488dd082ec02bd3f5dfae7cca9f7e9bb16",
+      "source_lines": 295,
+      "reader_sha256": "061d98cffca689bfa9b0bcd58cb699488dd082ec02bd3f5dfae7cca9f7e9bb16",
+      "reader_lines": 295,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "76409e71dbe377a47197b1444f8b17ba5f2e266931fb19655b7f90c4da701607",
+      "dossier_code_sha256": "94ed96cfe51dcd88792e0514cb45146a0945a0a1228c9b021f6f39105dbb9a56",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CubicGirth/TutteCoxeterCount.lean",
+      "source_sha256": "a2bd374c8af5156c4028813a5ee5ce6970f3626eb67bef06baeba435b3eaf454",
+      "source_lines": 512,
+      "reader_sha256": "a2bd374c8af5156c4028813a5ee5ce6970f3626eb67bef06baeba435b3eaf454",
+      "reader_lines": 512,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9f31ba24236afd75b79567ff0d85b4e5e90bb0f9b27a0985c27ee848077cd30f",
+      "dossier_code_sha256": "d97f5238c7e527366fc3045261483ee35719b908476f02a445f5574fb2a848fe",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "decl_doc"
+        ]
       ]
     },
     {
       "path": "CubicGirth/fidelity.json",
-      "source_sha256": "ac2bd7b9c672dfc1833f69fad86657b50de4351ca591a784418a2c6b75a40231",
-      "source_lines": 120,
-      "reader_sha256": "93aafa319e9e8d53f6a78163beda46342c567ff2899c1332cfc0083fe5717a91",
-      "reader_lines": 88,
+      "source_sha256": "b88aa3a61fdbf8f04e6c08db7ef47f123d642499529aa54ad2e04b5be431aa06",
+      "source_lines": 103,
+      "reader_sha256": "e4caffa54d5f9c20e53f25ba4c1313268be895c0f9a339b0d291d3d056e2a190",
+      "reader_lines": 85,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "CubicGirth/receipt.json",
-      "source_sha256": "8431afa596e6e7554eb27fa047001eb25a9b4a40eb2319db270ced1b2cea7c2e",
-      "source_lines": 9628,
-      "reader_sha256": "9ae3634402940e0738990b3b5fd0fcaba2830fc548ab9910d4f7c3cf60de442c",
+      "source_sha256": "6eca6ae14940a0255a517f021eaf83796d3cbdc230bfbb086aec0b34a1df36a7",
+      "source_lines": 9817,
+      "reader_sha256": "34498e0afa59ef8ce57d6257d3e84462e65c59139e591fc146a3a9ca08dd7456",
       "reader_lines": 9531,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "e6d2333671f1055d56515e47c4ade23624f87b576a87314aee1e635f36aae093",
+      "source_sha256": "dee2eb9ebd9e3e4014908c46ba2ff7eeef0ab61f90c735a9ec3a00cff3c02ccd",
       "source_lines": 52,
-      "reader_sha256": "b346ffed694cbae581f6b5a0bfcd9559c5e1d5bd3246cbfa43bc25d6122b7cf1",
+      "reader_sha256": "880ccd9ecc207bd755bf505e5fb4b3eec9a8459b8c02d716df4a05c91c9cdb85",
       "reader_lines": 54,
       "summary": "reader checksum note added"
     },
@@ -171,11 +1241,11 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "1b9e8b3b442bd70a5f2e3ba029cd6fa782fa6816dc2df5d234dab148cd814c22",
+      "source_sha256": "5b1ade55ec6ca0b554075e380598f5004a72aff44fceaf9158fa7a25834f8981",
       "source_lines": 225,
-      "reader_sha256": "95753b2f4646e97187b2e7e79de16fe706e342fa1e7135f658eff3095c6e5530",
+      "reader_sha256": "920de9d1c7b4991924b6bdb4a0be10bbbf79b761ee18a34d7414eb479942a779",
       "reader_lines": 225,
-      "summary": "standalone reader metadata export"
+      "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     }
   ]
 }

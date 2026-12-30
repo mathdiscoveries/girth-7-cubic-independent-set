@@ -142,10 +142,10 @@ open Finset
 
 /-! ## Pure-kernel proof of `girthSevenBound` (Theorem 2)
 
-Combines the 5,195-orbit `(F, E)` induction (`Girth7Induction`), `Aut(T_3)` invariance
-(`Girth7Aut.configSlackReal_aut`), the 128 parallel pure-kernel active-leaf + 13-interval
+Combines the `(F, E)` coverage proof by induction using 5,195 representatives (`Girth7Induction`), `Aut(T_3)` invariance
+(`CubicGirth.configSlackReal_aut`), the 128 parallel pure-kernel active-leaf + 13-interval
 Bernstein certificate shards (`Girth7Cert000..127`), the self-contained depth-2 head bound
-(`Depth2Head.girthSix_head_bound`), and exact `atanh` rational log bounds (`LogBounds`).
+(`CubicGirth.girthSix_head_bound`), and exact `atanh` rational log bounds (`LogBounds`).
 -/
 
 /-- Every canonical orbit `r < 5195` passes all 13 Bernstein intervals via the 128 verified shards. -/
@@ -407,7 +407,7 @@ theorem all_orbits_g7_ok (r : ℕ) (hr : r < 5195) :
               · exact checkG7Range_get 5168 15 g7CertShard126_ok r (by omega) (by omega)
               · exact checkG7Range_get 5183 12 g7CertShard127_ok r (by omega) (by omega)
 
-/-- Per-interval log-partition bound for every finite cubic graph of girth `≥ 7`. -/
+/-- Per-interval log-partition bound for every nonempty finite cubic graph of girth `≥ 7`. -/
 theorem girthSeven_interval_bound {n : ℕ} (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg7 : (7 : ℕ∞) ≤ G.egirth)
     (iv : Fin 13) :
@@ -512,7 +512,7 @@ theorem girthSeven_interval_bound {n : ℕ} (hn : 0 < n) (G : SimpleGraph (Fin n
   dsimp [u1, u2, u3, u4] at *
   linarith
 
-/-- Theorem 2 (canonical `Challenge.lean` signature): every finite cubic graph of girth `≥ 7` satisfies
+/-- Theorem 2 (canonical `Challenge.lean` signature): every nonempty finite cubic graph of girth `≥ 7` satisfies
 `Real.log (independentSetCount G) / n ≤ Real.log 476187 / 30 + 0.000008586237239455637230`. -/
 theorem girthSevenBound (n : ℕ) (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg : 7 ≤ G.egirth) :
@@ -587,8 +587,8 @@ theorem girthSevenBound (n : ℕ) (hn : 0 < n) (G : SimpleGraph (Fin n))
   simp only [sub_div] at s0 s1 s2 s3 s4 s5 s6 s7 s8 s9 s10 s11 s12
   linarith
 
-/-- Witness sharpness: the 30-vertex Tutte-Coxeter (3,8)-cage is cubic,
-has girth at least 8, and has exact independent-set count `476187`. -/
+/-- There exists a simple cubic graph on `Fin 30` with decidable adjacency, girth at least 8
+and exactly `476187` independent sets. The proof uses the Tutte-Coxeter graph as its witness. -/
 theorem tutteCoxeter_exists :
     ∃ G : SimpleGraph (Fin 30), ∃ (_ : DecidableRel G.Adj),
       G.IsRegularOfDegree 3 ∧ 8 ≤ G.egirth ∧ independentSetCount G = 476187 :=

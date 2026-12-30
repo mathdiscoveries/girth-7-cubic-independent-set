@@ -12,11 +12,12 @@ open Finset
 
 /-! ## Pure-kernel active-leaf polynomial evaluator for girth-7 configurations `(F, E)`
 
-Splits the 12 leaves into `E`-active leaves (`activeLeaf`) and `E`-isolated leaves (`isoLeaf`).
+Splits available leaves into those incident to an edge of `E` (`actVerts`) and isolated leaves (`isoMask`).
 Isolated leaves do not affect `E`-independence or `leafUncovered`/`leafSideB`, so the sum over
 all isolated subsets factors analytically across the 6 `w`-pairs and 3 branches (generalizing
-`g8BranchWeight`), cutting the leaf-set enumeration across all 5,195 orbits by 4× with zero
-stored polynomial tables.
+`g8BranchWeight`), reducing 1,891,791 independent leaf subsets across all 5,195
+representatives to 475,723 active subsets, using small local polynomial tables and no stored
+per-orbit rows.
 -/
 
 /-! ### `O(1)` 15-slot polynomial container and `rowEvalReal` -/
@@ -101,8 +102,8 @@ theorem rowEvalReal_default (t u : ℝ) (nu : Fin 15 → ℝ) :
   simp only [hD, mul_zero, Finset.sum_const_zero, sub_zero]
   simp [polyEvalInt]
 
-/-- Strict balanced-tree addition of two `Row17` accumulators (pattern-matched so kernel
-reduction shares both operands and keeps `polyAdd` depth `≤ 12`). -/
+/-- Componentwise addition of two `Row17` accumulators. In `evalActiveRow` the DFS
+combines rows along paths of at most 12 active leaves. -/
 def Row17.add : Row17 → Row17 → Row17
   | ⟨aZ, aZv, ⟨a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14⟩⟩,
     ⟨bZ, bZv, ⟨b0, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14⟩⟩ =>
@@ -306,7 +307,7 @@ def d3IntIFast (m0 m1 m2 : ℕ) : List ℤ :=
   | 2, 2, 2 => [1, 10, 36, 60, 50, 24, 7, 1]
   | _, _, _ => d3InteriorI m0 m1 m2
 
-/-- Precomputed `d3InteriorIv (m0, m1, m2) = t * (1 + t)^(m0 + m1 + m2)`. -/
+/-- Precomputed `d3InteriorIv m0 m1 m2 = t * (1 + t)^(m0 + m1 + m2)` for free counts in `{0,1,2}`. -/
 def d3IntIvFast (m0 m1 m2 : ℕ) : List ℤ :=
   match m0 + m1 + m2 with
   | 0 => [0, 1]

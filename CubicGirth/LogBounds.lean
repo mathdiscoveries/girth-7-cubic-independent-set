@@ -15,8 +15,8 @@ open Finset
 
 For `0 ≤ y < 1`, the function `f(y) = Real.log ((1 + y) / (1 - y))` satisfies
 `f'(y) = 2 / (1 - y^2) = 2 * ∑_{m < K} y^(2m) + 2 * y^(2K) / (1 - y^2)`.
-Applying the Mean Value Theorem on `[0, y]` yields two-sided rational enclosures of arbitrary
-precision:
+Applying the Mean Value Theorem on `[0, y]` yields two-sided bounds of arbitrary precision,
+rational when `y` is rational:
 `2 * ∑_{m < K} y^(2m+1) / (2m+1) ≤ log ((1 + y) / (1 - y)) ≤ 2 * ∑_{m < K} y^(2m+1) / (2m+1) + 2 * y^(2K+1) / ((2K+1) * (1 - y^2))`.
 -/
 

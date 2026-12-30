@@ -12,8 +12,9 @@ open Finset
 
 /-! ## Balanced tree lookup, fast `Aut(T_3)` bitmask actions, and O(1) refutation witnesses
 
-Provides the pure-kernel infrastructure for the 5,195-orbit girth-7 `(F, E)` induction:
-- `BTree α`: depth-13 balanced binary tree for `O(log N)` pure-kernel random access.
+Provides the pure-kernel infrastructure for the girth-7 `(F, E)` induction with 5,195 representatives:
+- `BTree.get` makes one comparison per internal node along the lookup path.
+  The balanced tables `canonTree` and `baseMapTree` have depths 13 and 12, respectively.
 - `crossPairIdx` / `crossPairOfIdx` / `eBitSet`: `O(1)` closed-form cross-branch edge indexing.
 - `applyPermF` / `applyPermE`: fast bitmask actions of `autOfNat code` proved equivalent to
   `Tree3Aut` pushforward on `FOfMask` / `EOfMask`.
@@ -21,7 +22,7 @@ Provides the pure-kernel infrastructure for the 5,195-orbit girth-7 `(F, E)` ind
 - `checkRefuteCode`: packed `O(1)` refutation witness checker proving `¬ isAdmissibleEdgeGraph`.
 -/
 
-/-! ### Depth-13 balanced binary tree for `O(log N)` pure-kernel lookup -/
+/-! ### Binary tree lookup by split index -/
 
 inductive BTree (α : Type*) where
   | leaf (v : α)

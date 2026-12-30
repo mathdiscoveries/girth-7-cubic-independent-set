@@ -21,8 +21,9 @@ pairwise non-adjacent 4-vertex paths `P_4`:
 - `P_3 : 11 - 10 - 19 - 20`
 - `P_4 : 17 - 16 - 25 - 26`
 
-Summing the product of the five `P_4` independent-set counts over all `2^10 = 1024`
-subsets of `S` certifies `independentSetCount CubicGirthWitness.graph = 476187` in
+For each of the `2^10 = 1024` subsets of `S`, exclude its neighbors on each path and
+multiply the independent-set counts of the five remaining induced subgraphs. Summing
+these products certifies `independentSetCount CubicGirthWitness.graph = 476187` in
 pure kernel arithmetic.
 -/
 
@@ -72,7 +73,8 @@ def pathCutMask : Fin 5 → Fin 4 → Nat
   | ⟨_, _⟩, ⟨2, _⟩ => 1 <<< 8
   | ⟨_, _⟩, ⟨_, _⟩ => (1 <<< 1) ||| (1 <<< 9)
 
-/-- Product of the five `P_4` counts for a 10-bit subset `mask` of `S`. -/
+/-- Product of the five `P_4` counts after excluding neighbors of the subset of `S`
+selected by the 10-bit `mask`. -/
 def prodP4 (mask : Nat) : Nat :=
   let one (r : Fin 5) : Nat :=
     p4Count ((mask &&& pathCutMask r 0) == 0)
@@ -81,7 +83,7 @@ def prodP4 (mask : Nat) : Nat :=
             ((mask &&& pathCutMask r 3) == 0)
   one 0 * one 1 * one 2 * one 3 * one 4
 
-/-- Sum of `prodP4 mask` over all extensions of the low bits of a mask. At depth ten,
+/-- At depth `d`, sum `prodP4 (mask ||| a)` over all natural numbers `a < 2^d`. At depth ten,
 starting from zero, this visits each subset of the ten cut vertices once. -/
 def sumProdP4Tree : Nat → Nat → Nat
   | 0, mask => prodP4 mask

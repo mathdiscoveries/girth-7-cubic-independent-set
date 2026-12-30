@@ -67,7 +67,7 @@ abbrev tutteCoxeterGraph : SimpleGraph (Fin 30) :=
     | 29 => [0, 12, 28]
     | _ => [] : List (Fin 30))
 
-/-- Theorem 2: every finite cubic graph of girth at least 7 satisfies
+/-- Theorem 2: every nonempty finite cubic graph of girth at least 7 satisfies
 `(1/n) log i(G) ≤ (1/30) log 476187 + 0.000008586237239455637230`. -/
 theorem girthSevenBound (n : ℕ) (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg : 7 ≤ G.egirth) :
@@ -75,7 +75,7 @@ theorem girthSevenBound (n : ℕ) (hn : 0 < n) (G : SimpleGraph (Fin n))
       Real.log 476187 / 30 + 0.000008586237239455637230 := by
   sorry
 
-/-- Theorem 3: every finite cubic graph of girth at least 8 satisfies
+/-- Theorem 3: every nonempty finite cubic graph of girth at least 8 satisfies
 `(1/n) log i(G) ≤ (1/30) log 476187 + 0.000008404413609419833539`. -/
 theorem girthEightBound (n : ℕ) (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg : 8 ≤ G.egirth) :

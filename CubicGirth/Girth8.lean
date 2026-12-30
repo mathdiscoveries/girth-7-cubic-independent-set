@@ -25,15 +25,15 @@ theorem g8All56_ok :
 
 /-! ## Pure-kernel proof of `girthEightBound` (Theorem 3)
 
-Connects `Depth3Model.depth3_local_sum_eq` (with empty leaf-edge graph `E = ∅` from
-`Depth3Ball.not_adj_xx_of_girth8`) to the 56-row closed form `g8TriplePolys`, proves symmetry
+Connects `CubicGirth.depth3_local_sum_eq` (with empty leaf-edge graph `E = ∅` from
+`Depth3Ball.not_adj_xx_of_girth8`) to the 56-row closed form `g8RowOfTriple`, proves symmetry
 under branch permutations so every triple `(s0, s1, s2)` reduces to `g8SortedTriples`, applies
 the 13-interval zero-bisection Bernstein certificates from `Girth8Cert.lean`, telescopes via
 `log_indepPoly_interval_deg4_le` + `girthSix_head_bound`, and bounds all logarithms via
-`LogBounds.log_div_bounds`.
+`CubicGirth.log_div_bounds`.
 -/
 
-/-! ### Helper lemmas connecting `List.foldl`, `atanhRat`, and `g8TriplePolys` -/
+/-! ### Helper lemmas connecting `List.foldl`, `atanhRat`, and `g8RowOfTriple` -/
 
 private theorem foldl_range_add_eq_sum {α : Type*} [AddCommMonoid α] (n : ℕ) (f : ℕ → α) (init : α) :
     (List.range n).foldl (fun acc m => acc + f m) init = init + ∑ m ∈ Finset.range n, f m := by
@@ -89,7 +89,7 @@ theorem fhLowerRat_le_log_tutteCoxeter :
     linarith
   linarith
 
-/-! ### Closed-form evaluation and symmetry of `g8TriplePolys` -/
+/-! ### Closed-form evaluation and symmetry of `g8RowOfTriple` -/
 
 /-- Branch-level evaluation of `g8BranchWeight`. -/
 theorem polyEvalInt_g8BranchWeight (s : Fin 6) (m : ℕ) (t : ℝ) :
@@ -115,7 +115,7 @@ theorem polyEvalInt_g8BranchWeight (s : Fin 6) (m : ℕ) (t : ℝ) :
       | succ _ =>
         simp only [polyEvalInt_mul, polyEvalInt_sub, polyEvalInt_pow, h11, h1]
 
-/-- Real evaluation of `g8TriplePolys` as an explicit sum over `m : Fin 3 → Fin 3`. -/
+/-- One summand for fixed `m : Fin 3 → Fin 3` in the real evaluation of `g8RowOfTriple`. -/
 def g8TermEval (s0 s1 s2 : Fin 6) (t u : ℝ) (nu : Fin 15 → ℝ) (m : Fin 3 → Fin 3) : ℝ :=
   (polyEvalInt (g8BranchWeight s0 (m 0).val) t *
    polyEvalInt (g8BranchWeight s1 (m 1).val) t *
@@ -496,7 +496,7 @@ private theorem g8RowEvalReal_g8RowOfTriple (s0 s1 s2 : Fin 6) (t u : ℝ) (nu :
   rw [hsum27, hrow_eq, hstep0 _ 2, hstep0 _ 1, hstep0 _ 0, g8RowEvalReal_default, zero_add]
   simp only [Fin.sum_univ_three]
 
-/-- Symmetry of `g8TriplePolys` under swapping `(s0, s1)`. -/
+/-- Symmetry of the sum of `g8TermEval` over `m` under swapping `(s0, s1)`. -/
 private theorem g8TriplePolys_eval_swap01 (s0 s1 s2 : Fin 6) (t u : ℝ) (nu : Fin 15 → ℝ) :
     ∑ m : Fin 3 → Fin 3, g8TermEval s0 s1 s2 t u nu m =
     ∑ m : Fin 3 → Fin 3, g8TermEval s1 s0 s2 t u nu m := by
@@ -531,7 +531,7 @@ private theorem g8TriplePolys_eval_swap01 (s0 s1 s2 : Fin 6) (t u : ℝ) (nu : F
   rw [hsum]
   ring
 
-/-- Symmetry of `g8TriplePolys` under swapping `(s1, s2)`. -/
+/-- Symmetry of the sum of `g8TermEval` over `m` under swapping `(s1, s2)`. -/
 private theorem g8TriplePolys_eval_swap12 (s0 s1 s2 : Fin 6) (t u : ℝ) (nu : Fin 15 → ℝ) :
     ∑ m : Fin 3 → Fin 3, g8TermEval s0 s1 s2 t u nu m =
     ∑ m : Fin 3 → Fin 3, g8TermEval s0 s2 s1 t u nu m := by
@@ -610,7 +610,7 @@ private theorem exists_sorted_g8Triple (s0 s1 s2 : Fin 6) (t u : ℝ) (nu : Fin 
     exact max_le (le_trans (min_le_max) (le_max_left _ _)) (le_trans (min_le_right _ _) (le_max_right _ _))
   exact ⟨a, b, s2'', hmem a b s2'' hab hbc, h1.trans (h2.trans h3)⟩
 
-/-- When `E = ∅`, `configSlackReal F (fun _ _ => false)` equals the `g8TriplePolys` evaluation. -/
+/-- When `E = ∅`, `configSlackReal F (fun _ _ => false)` equals the sum of `g8TermEval` over `m`. -/
 theorem configSlackReal_emptyE_eq_g8 (F : Fin 12 → Bool) (t u : ℝ) (nu : Fin 15 → ℝ) :
     let side (i : Fin 3) : Fin 6 :=
       pairCode
@@ -843,10 +843,10 @@ theorem configSlackReal_emptyE_eq_g8 (F : Fin 12 → Bool) (t u : ℝ) (nu : Fin
       ring
   rw [hbranch 0, hbranch 1, hbranch 2]
 
-/-! ### Linking `checkG8Direct` certificates to interval bounds -/
+/-! ### Linking `checkG8TripleAll13` certificates to interval bounds -/
 
-/-- Soundness of `g8All56_ok`: proves the interval occupancy inequality
-on `[cert.A / cert.Q, cert.B / cert.Q]` for every cubic graph of girth `≥ 8`. -/
+/-- Soundness of `g8All56_ok`: uses the occupancy inequality to bound the normalized log-partition increment
+on `[cert.A / cert.Q, cert.B / cert.Q]` for every nonempty finite cubic graph of girth `≥ 8`. -/
 theorem girthEight_interval_bound {n : ℕ} (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg8 : (8 : ℕ∞) ≤ G.egirth)
     (iv : Fin 13) :
@@ -968,7 +968,7 @@ theorem girthEight_interval_bound {n : ℕ} (hn : 0 < n) (G : SimpleGraph (Fin n
   dsimp [u1, u2, u3, u4] at *
   linarith
 
-/-- Theorem 3 (canonical `Challenge.lean` signature): every finite cubic graph of girth `≥ 8` satisfies
+/-- Theorem 3 (canonical `Challenge.lean` signature): every nonempty finite cubic graph of girth `≥ 8` satisfies
 `Real.log (independentSetCount G) / n ≤ Real.log 476187 / 30 + 0.000008404413609419833539`. -/
 theorem girthEightBound (n : ℕ) (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg : 8 ≤ G.egirth) :

@@ -14,9 +14,9 @@ open Finset
 
 /-! ## Exact 13-interval zero-bisection Bernstein certificate for girth `≥ 7`
 
-Covers all 5,195 canonical `(F, E)` orbits on `[1/32, 1]` using degree-4 `u(t)` and degree-2 `ν_j(t)`
+Covers all 5,195 tabulated `(F, E)` representatives on `[1/32, 1]` using degree-4 `u(t)` and degree-2 `ν_j(t)`
 with `D = 10^10`, precomputed literal `20 × 20` homogeneous Bernstein matrices verified against
-`bernsteinEntry`, and linear-pass `listDot` evaluation (`0 native_decide`, `0 sorry`).
+`bernsteinEntry`, and linear-pass `dotIntNatNonneg` evaluation (`0 native_decide`, `0 sorry`).
 -/
 
 def g7Certs : Array Deg4IntervalCert := #[
@@ -250,7 +250,7 @@ theorem configSlackReal_nonneg_of_checkOrbitG7 (Fmask Emask : ℕ)
   have hmul := polyEvalInt_rowSlackPoly cert row t hDpos
   exact nonneg_of_mul_nonneg_right (hmul.symm ▸ hsp_nn) hDpos
 
-/-- Exact rational arithmetic closure for Theorem B (`girthSevenBound`):
+/-- Exact rational arithmetic closure for Theorem 2 (`girthSevenBound`):
 `headUpperRat + ∑_{i < 13} g8IntervalUpperRat g7Certs[i] ≤ fhLowerRat + 8586237239455637230 / 10^24`. -/
 theorem g7TotalUpper_le_target :
     headUpperRat +

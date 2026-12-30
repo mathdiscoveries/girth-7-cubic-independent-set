@@ -17,7 +17,8 @@ open Finset
 
 For every finite simple cubic graph `G` on `Fin n` (`n > 0`) with `6 ≤ G.egirth`
 (covering both girth `≥ 7` and girth `≥ 8`), this module proves an exact pure-kernel upper bound
-on `Real.log (indepPoly G (1/32)) / n` using only the 10 depth-2 local-view configurations and a
+on `Real.log (indepPoly G (1/32)) / n` using all 27 ordered triples of available leaf counts
+(10 configurations up to branch permutation) and a
 single degree-7 polynomial dual on `[0, 1/32]`, eliminating any external citation to
 Perarnau–Perkins Theorem 5.
 -/
@@ -198,7 +199,7 @@ theorem d2SlackPoly_nonneg (k0 k1 k2 : ℕ) (hk0 : k0 < 3) (hk1 : k1 < 3) (hk2 :
 
 /-! ### Linking `innerIndepSets G (ball2Finset B) J` to `d2TriplePolys` -/
 
-/-- Number of leaves `B.w i j` (`j : Fin 2`) on branch `i` unblocked by outside set `J`. -/
+/-- Set of leaf indices `j` for leaves `B.w i j` (`j : Fin 2`) on branch `i` unblocked by outside set `J`. -/
 def availLeaves2 {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]
     {v : Fin n} (B : Depth2Ball G v) (J : Finset (Fin n)) (i : Fin 3) : Finset (Fin 2) :=
   Finset.univ.filter (fun j : Fin 2 => ∀ y ∈ J, ¬ G.Adj (B.w i j) y)
@@ -898,7 +899,7 @@ theorem depth2_local_sum_eq {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.
     ring
   rw [hleaf, hinter]
 
-/-- Self-contained pure-kernel head bound on `[0, 1/32]` for EVERY cubic graph of girth `≥ 6`:
+/-- Self-contained pure-kernel head bound on `[0, 1/32]` for every nonempty finite cubic graph of girth `≥ 6`:
 `Real.log (indepPoly G (1/32)) / n ≤ ∑_{p=0}^6 (d2HeadU[p+1] / d2Scale) * (1/32)^(p+1) / (p+1)`. -/
 theorem girthSix_head_bound {n : ℕ} (hn : 0 < n) (G : SimpleGraph (Fin n))
     [DecidableRel G.Adj] (hc : G.IsRegularOfDegree 3) (hg : (6 : ℕ∞) ≤ G.egirth) :

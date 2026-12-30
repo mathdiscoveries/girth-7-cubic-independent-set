@@ -18,7 +18,7 @@ open Finset
 
 /-! ## Exact homogeneous Bernstein positivity certificate on `[A/Q, B/Q]`
 
-For any integer polynomial `P(t) = ∑_{m=0}^d c_m t^m` on `[A/Q, B/Q]` (`Q > 0`, `A ≤ B`),
+For any integer polynomial `P(t) = ∑_{m=0}^d c_m t^m` on `[A/Q, B/Q]` (natural numbers `A, B, Q` with `Q > 0` and `A ≤ B`),
 substituting `t = (1 - s) * (A / Q) + s * (B / Q)` (`s ∈ [0, 1]`) and multiplying by `Q^d` gives
 
   `Q^d * P(t) = ∑_{i=0}^d (∑_{m=0}^d c_m * M(i, m)) * s^i * (1 - s)^(d - i)`

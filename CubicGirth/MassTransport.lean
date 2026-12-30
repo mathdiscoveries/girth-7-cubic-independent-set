@@ -171,8 +171,8 @@ theorem sum_indepSets_split_ball {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableR
   · intro I _
     rw [Finset.sdiff_union_inter]
 
-/-- Weak duality template: if for a fixed vertex `v` and ball `B(v)` and every outside
-independent set `J ∈ outerIndepSets G (B v)` we have
+/-- Weak duality template: if `t ≥ 0` and for every vertex `v` with its assigned ball `B(v)`
+and every outside independent set `J ∈ outerIndepSets G (B v)` we have
 `0 ≤ ∑ S ∈ innerIndepSets G (B v) J, t ^ S.card * (u - (if v ∈ J ∪ S then 1 else 0) - ∑ p, nu p * edgeDiff(J ∪ S, v, p))`,
 then summing over all `v` cancels the mass-transport terms and yields
 `∑ v, vertexWeight G v t ≤ n * u * indepPoly G t`. -/

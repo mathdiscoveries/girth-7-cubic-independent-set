@@ -15,7 +15,7 @@ open Finset
 Defines the 3,072-element automorphism group `Tree3Aut` of the depth-3 cubic tree `T_3`
 acting on the 12 leaves `Fin 12`, proves that `configSlackReal` is invariant under every
 `σ : Tree3Aut`, defines the 48 cross-branch leaf pairs and the 5-condition admissibility
-predicate `isAdmissibleMask`, and proves that for every cubic graph `G` with `7 ≤ G.egirth`,
+predicate `isAdmissibleEdgeGraph`, and proves that for every cubic graph `G` with `7 ≤ G.egirth`,
 the induced leaf configuration `(ballLeafF G B J, ballLeafE G B J)` is admissible.
 -/
 
@@ -346,7 +346,8 @@ def maskOfE (E : Fin 12 → Fin 12 → Bool) : ℕ :=
     let p := crossPairs[idx]!
     if E p.1 p.2 then acc ||| (1 <<< idx) else acc) 0
 
-/-- Exact 5-condition admissibility predicate on a 48-bit cross-branch edge mask `Emask`,
+/-- Admissibility predicate on a Boolean leaf relation `E`, with the last of the five constraints
+split into two cases below,
 matching `is_admissible_mask` in `gen_g7_cert.py`:
 0. every leaf has `E`-degree `≤ 2`,
 1. no 2-edge path `a - b - c` with `a / 4 = c / 4`,

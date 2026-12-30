@@ -16,8 +16,9 @@ open Finset
 
 For any finite simple graph `G` on `Fin n` (`n > 0`), the independence polynomial is
 `indepPoly G t = ∑ s ∈ indepSets G, t ^ s.card`. Its logarithmic derivative at `t > 0`
-equals `(1 / t) * (∑ v, vertexWeight G v t) / indepPoly G t`. Hence any piecewise smooth
-upper bound `U` with `(∑ v, vertexWeight G v t) ≤ n * (t * U' t) * indepPoly G t` on `(a, b)`
+equals `(1 / t) * (∑ v, vertexWeight G v t) / indepPoly G t`. Hence for `0 ≤ a ≤ b`,
+any `U` continuous on `[a,b]` and differentiable on `(a,b)` with
+`(∑ v, vertexWeight G v t) ≤ n * (t * U' t) * indepPoly G t` on `(a, b)`
 yields `(Real.log (indepPoly G b) - Real.log (indepPoly G a)) / n ≤ U b - U a` directly via
 the Mean Value Theorem, with no measure-theoretic integration machinery required.
 -/
@@ -119,7 +120,7 @@ theorem sum_vertexWeight_eq_mul_deriv {n : ℕ} (G : SimpleGraph (Fin n)) [Decid
     simp only [Nat.add_sub_cancel]
     ring
 
-/-- MVT integral inequality on `[a, b]`: if `U` is continuous on `[a, b]` with derivative `U'`
+/-- For `n > 0` and `0 ≤ a ≤ b`, if `U` is continuous on `[a, b]` with derivative `U'`
 on `(a, b)` satisfying `∑ v, vertexWeight G v t ≤ n * (t * U' t) * indepPoly G t` for all
 `t ∈ (a, b)`, then `(log P_G(b) - log P_G(a)) / n ≤ U b - U a`. -/
 theorem log_indepPoly_sub_div_le {n : ℕ} (hn : 0 < n) (G : SimpleGraph (Fin n))
